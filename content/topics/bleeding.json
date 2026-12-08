@@ -1,0 +1,141 @@
+{
+ "id": "bleeding",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Starke Blutung",
+  "en": "Heavy bleeding"
+ },
+ "items": [
+  {
+   "id": "bleeding.litre",
+   "kind": "note",
+   "de": "Etwa 1 Liter Blutverlust ist für Erwachsene lebensgefährlich.",
+   "en": "Losing about 1 litre of blood is life-threatening for an adult.",
+   "sources": [
+    "drk-blutungen"
+   ]
+  },
+  {
+   "id": "bleeding.press",
+   "kind": "step",
+   "de": "Fest und direkt auf die blutende Stelle drücken.",
+   "en": "Press firmly and directly on the bleeding place.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.call",
+   "kind": "step",
+   "de": "Bei starker Blutung: 112 rufen oder rufen lassen.",
+   "en": "With heavy bleeding: call 112, or have someone call.",
+   "sources": [
+    "drk-blutungen",
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.lie",
+   "kind": "step",
+   "de": "Die Person hinlegen.",
+   "en": "Lay the person down.",
+   "sources": [
+    "drk-blutungen"
+   ]
+  },
+  {
+   "id": "bleeding.cloth",
+   "kind": "note",
+   "de": "Ohne Verbandszeug geht jedes saubere Tuch.",
+   "en": "Without a dressing, any clean cloth will do.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "head": {
+    "de": "Druckverband",
+    "en": "Pressure bandage"
+   }
+  },
+  {
+   "id": "bleeding.pad",
+   "kind": "step",
+   "de": "Die Wundauflage eines Verbandpäckchens auf die Wunde legen.",
+   "en": "Put the pad of one dressing pack on the wound.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "bleeding.second",
+   "kind": "step",
+   "de": "Ein zweites Päckchen ungeöffnet als Druckpolster darauflegen und umwickeln.",
+   "en": "Lay a second pack, unopened, on top as a pressure pad and bandage over it.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "head": {
+    "de": "Tourniquet (Abbinden)",
+    "en": "Tourniquet"
+   }
+  },
+  {
+   "id": "bleeding.tq",
+   "kind": "step",
+   "de": "Blutet ein Arm oder Bein trotz Drücken lebensgefährlich weiter: so schnell wie möglich ein Tourniquet anlegen.",
+   "en": "If an arm or leg keeps bleeding dangerously despite pressure: put on a tourniquet as soon as possible.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.tq-place",
+   "kind": "step",
+   "de": "5 bis 7 cm über der Wunde, nicht über einem Gelenk.",
+   "en": "5 to 7 cm above the wound, not over a joint.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.tq-tight",
+   "kind": "step",
+   "de": "Zuziehen, bis die Blutung aufhört. Das kann weh tun.",
+   "en": "Tighten it until the bleeding stops. This may hurt.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.tq-time",
+   "kind": "step",
+   "de": "Die Uhrzeit aufschreiben.",
+   "en": "Write down the time.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.tq-loose",
+   "kind": "dont",
+   "de": "Das Tourniquet nicht wieder lösen. Das macht nur medizinisches Personal.",
+   "en": "Do not loosen the tourniquet. Only medical staff do that.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "bleeding.drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: den Arm oder das Bein wenn möglich hochhalten. Seine Seite nennt kein Tourniquet.",
+   "en": "German Red Cross: hold the arm or leg up if possible. Its page does not name a tourniquet.",
+   "sources": [
+    "drk-blutungen"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,16 @@
+singleton Theme Theme.qml
+singleton Prefs Prefs.qml
+singleton Guide Guide.qml
+Label Label.qml
+Btn Btn.qml
+RowBtn RowBtn.qml
+DontMark DontMark.qml
+LookMark LookMark.qml
+Block Block.qml
+Pager Pager.qml
+Bar Bar.qml
+PageBar PageBar.qml
+HomePage HomePage.qml
+ChapterPage ChapterPage.qml
+TopicPage TopicPage.qml
+SourcesPage SourcesPage.qml

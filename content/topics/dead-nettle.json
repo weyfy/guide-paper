@@ -1,0 +1,92 @@
+{
+ "id": "dead-nettle",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Weiße Taubnessel",
+  "en": "White dead-nettle"
+ },
+ "items": [
+  {
+   "id": "dead-nettle.names",
+   "kind": "names",
+   "de": "Englisch: white dead-nettle. Lateinisch: Lamium album.",
+   "en": "German: Weiße Taubnessel. Latin: Lamium album.",
+   "sources": [
+    "wikipedia-de-taubnessel",
+    "wikipedia-en-lamium"
+   ]
+  },
+  {
+   "drawing": "dead-nettle"
+  },
+  {
+   "id": "dead-nettle.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "In Mitteleuropa an Rändern von Wegen und Wiesen, in Gräben und Hecken, auf Schuttplätzen.",
+   "en": "In Central Europe on the edges of paths and meadows, in ditches and hedges, on rubble sites.",
+   "sources": [
+    "wikipedia-de-taubnessel"
+   ]
+  },
+  {
+   "id": "dead-nettle.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Blüht April bis September oder Oktober.",
+   "en": "Flowers April to September or October.",
+   "sources": [
+    "wikipedia-de-taubnessel"
+   ]
+  },
+  {
+   "id": "dead-nettle.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die jungen Blätter, roh oder gekocht.",
+   "en": "The young leaves, raw or cooked.",
+   "sources": [
+    "wikipedia-de-taubnessel"
+   ]
+  },
+  {
+   "id": "dead-nettle.look",
+   "kind": "lookalike",
+   "de": "Große Brennnessel (Urtica dioica)",
+   "en": "common nettle (Urtica dioica)",
+   "sources": [
+    "wikipedia-en-lamium"
+   ]
+  },
+  {
+   "id": "dead-nettle.look-mark",
+   "kind": "mark",
+   "de": "Die Brennnessel brennt, die Taubnessel nicht.",
+   "en": "The nettle stings; the dead-nettle does not.",
+   "sources": [
+    "wikipedia-en-lamium"
+   ]
+  },
+  {
+   "id": "dead-nettle.look-bad",
+   "kind": "bad",
+   "de": "Harmlos: Die Brennnessel isst man gekocht oder als Salat.",
+   "en": "Harmless: the nettle is eaten cooked or as a salad.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "id": "dead-nettle.wash",
+   "kind": "note",
+   "de": "Wie alle Wildkräuter vor dem Essen gründlich waschen (Fuchsbandwurm).",
+   "en": "Like all wild herbs, wash well before eating (fox tapeworm).",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  }
+ ]
+}

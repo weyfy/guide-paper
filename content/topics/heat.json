@@ -1,0 +1,136 @@
+{
+ "id": "heat",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Hitzschlag und Hitzeerschöpfung",
+  "en": "Heat stroke and heat exhaustion"
+ },
+ "items": [
+  {
+   "head": {
+    "de": "Hitzschlag",
+    "en": "Heat stroke"
+   }
+  },
+  {
+   "id": "heat.signs",
+   "kind": "note",
+   "de": "Verdacht auf Hitzschlag bei Verwirrtheit, Unruhe, Orientierungslosigkeit, Krampfanfall oder wenn die Person nicht reagiert.",
+   "en": "Think of heat stroke with confusion, agitation, disorientation, seizures, or if the person does not respond.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "heat.112",
+   "kind": "step",
+   "de": "Sofort 112 rufen.",
+   "en": "Call 112 at once.",
+   "sources": [
+    "drk-hitzschlag",
+    "nhs-heat"
+   ]
+  },
+  {
+   "id": "heat.out",
+   "kind": "step",
+   "de": "Aus der Hitze holen: in den Schatten oder an einen kühleren Ort, unnötige Kleidung ausziehen.",
+   "en": "Get the person out of the heat, into shade or a cooler place, and take off extra clothing.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "heat.unconscious",
+   "kind": "step",
+   "de": "Ist oder wird die Person bewusstlos: stabile Seitenlage, Rettungsdienst informieren. Atmung laufend prüfen. Kein Lebenszeichen: Wiederbelebung.",
+   "en": "If the person is or becomes unconscious: recovery position, let the ambulance service know. Keep checking their breathing. No sign of life: CPR.",
+   "sources": [
+    "nhs-heat",
+    "drk-hitzschlag"
+   ]
+  },
+  {
+   "id": "heat.water",
+   "kind": "step",
+   "de": "Am besten: den Körper bis zum Hals in Wasser von 1 bis 26 °C legen.",
+   "en": "Best: put the body up to the neck in water of 1 to 26 °C.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "heat.sheet",
+   "kind": "step",
+   "de": "Sonst: in ein kühles, nasses Tuch wickeln, Luft zufächeln oder mit kaltem Wasser abwaschen.",
+   "en": "Otherwise: wrap them in a cool wet sheet, fan them, or sponge them with cold water.",
+   "sources": [
+    "nhs-heat",
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "heat.until",
+   "kind": "step",
+   "de": "Kühlen, bis die Kerntemperatur unter 39 °C liegt. Ohne Thermometer: 15 Minuten lang oder bis die Person wieder klar denkt, je nachdem, was zuerst eintritt.",
+   "en": "Cool until the core temperature is below 39 °C. Without a thermometer: for 15 minutes or until the person thinks clearly again, whichever comes first.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "heat.first",
+   "kind": "step",
+   "de": "Danach bei Bedarf weiter kühlen, bis der Rettungsdienst da ist.",
+   "en": "After that, keep cooling as needed until the ambulance comes.",
+   "sources": [
+    "rcuk-fa",
+    "nhs-heat"
+   ]
+  },
+  {
+   "id": "heat.drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: sofort in den Schatten, Oberkörper hoch lagern. Getränke nur bei vollem Bewusstsein. Ist die Person benommen: Beine hoch lagern. Mit feuchten Tüchern kühlen, vor allem Kopf und Nacken. Eis nie direkt auf die Haut.",
+   "en": "German Red Cross: into the shade at once, upper body raised. Drinks only if fully conscious. If dazed: raise the legs. Cool with wet cloths, above all head and neck. Never put ice directly on the skin.",
+   "sources": [
+    "drk-hitzschlag"
+   ]
+  },
+  {
+   "head": {
+    "de": "Hitzeerschöpfung",
+    "en": "Heat exhaustion"
+   },
+   "call": true
+  },
+  {
+   "id": "heat.exh-cool",
+   "kind": "step",
+   "de": "An einen kühlen Ort bringen, unnötige Kleidung ausziehen, viel Wasser trinken lassen.",
+   "en": "Move the person to a cool place, take off clothing they do not need, give plenty of water to drink.",
+   "sources": [
+    "nhs-heat"
+   ]
+  },
+  {
+   "id": "heat.exh-skin",
+   "kind": "step",
+   "de": "Haut mit kühlem Wasser besprühen oder abwischen, Luft zufächeln.",
+   "en": "Spray or sponge the skin with cool water and fan the person.",
+   "sources": [
+    "nhs-heat"
+   ]
+  },
+  {
+   "id": "heat.call",
+   "kind": "step",
+   "de": "Nach 30 Minuten noch unwohl oder Zeichen von Hitzschlag: 112 rufen.",
+   "en": "Still unwell after 30 minutes, or signs of heat stroke: call 112.",
+   "sources": [
+    "nhs-heat"
+   ]
+  }
+ ]
+}

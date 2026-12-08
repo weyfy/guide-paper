@@ -1,0 +1,101 @@
+{
+ "id": "recovery",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Stabile Seitenlage",
+  "en": "Recovery position"
+ },
+ "items": [
+  {
+   "id": "recovery.when",
+   "kind": "note",
+   "de": "Für eine Person, die weniger reagiert als normal und keine Wiederbelebung braucht.",
+   "en": "For a person who responds less than normal and does not need CPR.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "recovery.call",
+   "kind": "step",
+   "de": "Reagiert die Person nicht: laut um Hilfe rufen und 112 rufen lassen. Ist niemand da: selbst 112 wählen.",
+   "en": "If the person does not respond: shout for help and have someone call 112. If no one is there: call 112 yourself.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "recovery.check",
+   "kind": "step",
+   "de": "Die Atmung prüfen, etwa 10 Sekunden lang.",
+   "en": "Check the breathing for about 10 seconds.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "recovery.kneel",
+   "kind": "step",
+   "de": "Neben der Person knien. Ihre Beine strecken.",
+   "en": "Kneel beside the person. Straighten their legs.",
+   "sources": [
+    "drk-seitenlage"
+   ]
+  },
+  {
+   "id": "recovery.leg",
+   "kind": "step",
+   "de": "Das obere Bein anwinkeln, bis der Oberschenkel rechtwinklig zur Hüfte steht.",
+   "en": "Place the upper leg so that the thigh is at a right angle to the hip.",
+   "sources": [
+    "drk-seitenlage"
+   ]
+  },
+  {
+   "id": "recovery.mouth",
+   "kind": "step",
+   "de": "Den Kopf so legen, dass der Mund der tiefste Punkt ist.",
+   "en": "Place the head so that the mouth is the lowest point.",
+   "sources": [
+    "drk-seitenlage"
+   ]
+  },
+  {
+   "id": "recovery.again",
+   "kind": "step",
+   "de": "Die Atmung weiter prüfen, bis der Rettungsdienst da ist.",
+   "en": "Keep checking the breathing until the ambulance arrives.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "recovery.not",
+   "kind": "dont",
+   "de": "Nicht in die Seitenlage bei Schnappatmung, nach einem Unfall oder bei einer Verletzung.",
+   "en": "Do not use the recovery position with gasping breathing, after an accident or with an injury.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "recovery.gasp",
+   "kind": "note",
+   "de": "Schnappatmung ist ein Zeichen für Herzstillstand: Wiederbelebung.",
+   "en": "Gasping is a sign of cardiac arrest: start CPR.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "recovery.instead",
+   "kind": "note",
+   "de": "Nach einem Unfall oder bei einer Verletzung: nicht in die Seitenlage drehen, Kopf und Hals ruhig und gerade halten. Freie Atemwege gehen immer vor. Liegt die Person auf dem Bauch und sind die Atemwege nicht frei: mit Helfern im Ganzen auf den Rücken drehen, Hals und Körper in einer Linie.",
+   "en": "After an accident or with an injury: do not turn the person into the recovery position; keep the head and neck still and in line. An open airway always comes first. Face down and the airway not open: with helpers, turn them onto their back in one piece, the neck kept in line with the body.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  }
+ ]
+}

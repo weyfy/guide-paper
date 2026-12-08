@@ -1,0 +1,74 @@
+{
+ "id": "thorn-apple",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Gemeiner Stechapfel",
+  "en": "Poisonous: thorn apple"
+ },
+ "items": [
+  {
+   "id": "thorn-apple.names",
+   "kind": "names",
+   "de": "Englisch: thorn apple. Lateinisch: Datura stramonium.",
+   "en": "German: Gemeiner Stechapfel. Latin: Datura stramonium.",
+   "sources": [
+    "gizbonn-stechapfel"
+   ]
+  },
+  {
+   "drawing": "thorn-apple"
+  },
+  {
+   "id": "thorn-apple.dose",
+   "kind": "fact",
+   "label": "dose",
+   "de": "Sehr giftig: Schon kleine Mengen machen ernste Beschwerden.",
+   "en": "Very poisonous: even small amounts cause serious symptoms.",
+   "sources": [
+    "gizbonn-stechapfel"
+   ]
+  },
+  {
+   "id": "thorn-apple.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Unruhe, getrübtes Bewusstsein oder Halluzinationen, weite Pupillen, trockener Mund, kann kein Wasser lassen, erhöhte Temperatur, schneller Puls.",
+   "en": "Restlessness, clouded mind or hallucinations, wide pupils, dry mouth, cannot pass urine, raised temperature, fast pulse.",
+   "sources": [
+    "gizbonn-stechapfel"
+   ]
+  },
+  {
+   "id": "thorn-apple.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Sofort ins nächste Krankenhaus, mit Kindern in eine Kinderklinik.",
+   "en": "Go at once to the nearest hospital; with a child, to a children’s hospital.",
+   "sources": [
+    "gizbonn-stechapfel"
+   ]
+  },
+  {
+   "id": "thorn-apple.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "thorn-apple.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

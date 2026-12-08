@@ -1,0 +1,75 @@
+{
+ "id": "laburnum",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Gemeiner Goldregen",
+  "en": "Poisonous: laburnum"
+ },
+ "items": [
+  {
+   "id": "laburnum.names",
+   "kind": "names",
+   "de": "Englisch: laburnum. Lateinisch: Laburnum anagyroides.",
+   "en": "German: Gemeiner Goldregen. Latin: Laburnum anagyroides.",
+   "sources": [
+    "gizbonn-goldregen",
+    "wikipedia-de-goldregen"
+   ]
+  },
+  {
+   "drawing": "laburnum"
+  },
+  {
+   "id": "laburnum.dose",
+   "kind": "fact",
+   "label": "dose",
+   "de": "Schon jede Aufnahme ist kritisch.",
+   "en": "Any amount taken is critical.",
+   "sources": [
+    "gizbonn-goldregen"
+   ]
+  },
+  {
+   "id": "laburnum.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Erbrechen, Übelkeit, Zittern. Die Fachliteratur beschreibt Todesfälle durch Atemlähmung oder Kreislaufversagen.",
+   "en": "Vomiting, nausea, trembling. The literature describes deaths from paralysed breathing or circulatory failure.",
+   "sources": [
+    "gizbonn-goldregen"
+   ]
+  },
+  {
+   "id": "laburnum.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Sofort ins nächste Krankenhaus, mit Kindern in eine Kinderklinik.",
+   "en": "Go at once to the nearest hospital; with a child, to a children’s hospital.",
+   "sources": [
+    "gizbonn-goldregen"
+   ]
+  },
+  {
+   "id": "laburnum.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "laburnum.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

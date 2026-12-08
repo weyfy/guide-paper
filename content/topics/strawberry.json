@@ -1,0 +1,84 @@
+{
+ "id": "strawberry",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Wald-Erdbeere",
+  "en": "Wild strawberry"
+ },
+ "items": [
+  {
+   "id": "strawberry.names",
+   "kind": "names",
+   "de": "Englisch: wild strawberry. Lateinisch: Fragaria vesca.",
+   "en": "German: Wald-Erdbeere. Latin: Fragaria vesca.",
+   "sources": [
+    "wikipedia-de-walderdbeere"
+   ]
+  },
+  {
+   "drawing": "strawberry"
+  },
+  {
+   "id": "strawberry.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "An sonnigen bis leicht schattigen Stellen.",
+   "en": "In sunny to lightly shaded places.",
+   "sources": [
+    "wikipedia-de-walderdbeere"
+   ]
+  },
+  {
+   "id": "strawberry.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Blüht April bis Juni.",
+   "en": "Flowers April to June.",
+   "sources": [
+    "wikipedia-de-walderdbeere"
+   ]
+  },
+  {
+   "id": "strawberry.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die Früchte. Vorher gründlich waschen; Erhitzen über 60 °C ist das Sicherste.",
+   "en": "The fruit. Wash them well first; heating above 60 °C is safest.",
+   "sources": [
+    "wikipedia-de-walderdbeere",
+    "lgl-fuchsbandwurm"
+   ]
+  },
+  {
+   "id": "strawberry.look",
+   "kind": "lookalike",
+   "de": "Indische Scheinerdbeere (Potentilla indica)",
+   "en": "Potentilla indica (Indische Scheinerdbeere)",
+   "sources": [
+    "wikipedia-de-walderdbeere"
+   ]
+  },
+  {
+   "id": "strawberry.look-mark",
+   "kind": "mark",
+   "de": "Sie blüht gelb; echte Erdbeeren blühen weiß oder leicht rosa.",
+   "en": "Its flowers are yellow; true strawberries flower white or slightly pink.",
+   "sources": [
+    "wikipedia-en-potentilla",
+    "wikipedia-de-scheinerdbeere"
+   ]
+  },
+  {
+   "id": "strawberry.look-bad",
+   "kind": "bad",
+   "de": "Harmlos. Ihre Frucht ist 1 bis 2 cm groß, leuchtend rot und schmeckt nach wenig.",
+   "en": "Harmless. Its fruit is 1 to 2 cm, bright red, and has little taste.",
+   "sources": [
+    "wikipedia-de-scheinerdbeere"
+   ]
+  }
+ ]
+}

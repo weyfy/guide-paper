@@ -1,0 +1,90 @@
+{
+ "chapters": [
+  {
+   "id": "start",
+   "title": {
+    "de": "Notruf",
+    "en": "Emergency call"
+   },
+   "topics": [
+    "numbers",
+    "call"
+   ]
+  },
+  {
+   "id": "firstaid",
+   "title": {
+    "de": "Erste Hilfe",
+    "en": "First aid"
+   },
+   "topics": [
+    "cpr-adult",
+    "cpr-child",
+    "recovery",
+    "choking",
+    "bleeding",
+    "shock",
+    "burns",
+    "cold",
+    "heat",
+    "bone",
+    "wound",
+    "tick",
+    "adder",
+    "sting",
+    "poison"
+   ]
+  },
+  {
+   "id": "plants",
+   "title": {
+    "de": "Pflanzen",
+    "en": "Plants"
+   },
+   "topics": [
+    "plants-rules",
+    "nettle",
+    "dead-nettle",
+    "bilberry",
+    "strawberry",
+    "elder",
+    "chestnut",
+    "monkshood",
+    "foxglove",
+    "thorn-apple",
+    "laburnum",
+    "bittersweet",
+    "nightshade",
+    "hemlock"
+   ],
+   "heads": [
+    {
+     "before": "nettle",
+     "de": "Zum Essen",
+     "en": "To eat"
+    },
+    {
+     "before": "monkshood",
+     "de": "Giftig: diese kennen",
+     "en": "Poisonous: know these"
+    }
+   ]
+  },
+  {
+   "id": "basics",
+   "title": {
+    "de": "Grundwissen",
+    "en": "Basics"
+   },
+   "topics": [
+    "water",
+    "fire",
+    "shelter",
+    "signals",
+    "direction",
+    "knots",
+    "lost"
+   ]
+  }
+ ]
+}

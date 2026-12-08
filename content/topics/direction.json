@@ -1,0 +1,85 @@
+{
+ "id": "direction",
+ "chapter": "basics",
+ "title": {
+  "de": "Richtung ohne Kompass",
+  "en": "Direction without a compass"
+ },
+ "items": [
+  {
+   "head": {
+    "de": "Mit dem Schatten",
+    "en": "With a shadow"
+   }
+  },
+  {
+   "id": "direction.stick",
+   "kind": "step",
+   "de": "Einen Stock von etwa 1 m aufstellen.",
+   "en": "Stand up a stick about 1 m long.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "direction.west",
+   "kind": "step",
+   "de": "Die Spitze des Schattens markieren. Diese erste Marke ist immer Westen.",
+   "en": "Put a mark at the tip of the shadow. This first mark is always west.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "direction.east",
+   "kind": "step",
+   "de": "10 bis 15 Minuten warten. Die neue Schattenspitze markieren: Das ist Osten.",
+   "en": "Wait 10 to 15 minutes. Put a mark at the new shadow tip: this is east.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "head": {
+    "de": "Mit einer Uhr (Nordhalbkugel)",
+    "en": "With a watch (northern half of the earth)"
+   }
+  },
+  {
+   "id": "direction.watch",
+   "kind": "step",
+   "de": "Die Uhr waagerecht halten. Den Stundenzeiger auf die Sonne richten.",
+   "en": "Hold the watch flat. Point the hour hand at the sun.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "direction.half",
+   "kind": "step",
+   "de": "Den Winkel zwischen Stundenzeiger und der 12 halbieren: Das ist die Nord-Süd-Linie.",
+   "en": "Halve the angle from the hour hand to the 12: that is the north-south line.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "direction.noon",
+   "kind": "note",
+   "de": "Mittags steht die Sonne im Süden: So erkennt man, welches Ende Norden ist.",
+   "en": "At noon the sun is in the south: that tells you which end is north.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "direction.time",
+   "kind": "note",
+   "de": "Die wahre Ortszeit nehmen, keine Sommerzeit.",
+   "en": "Use true local time, not summer time.",
+   "sources": [
+    "army-survival"
+   ]
+  }
+ ]
+}

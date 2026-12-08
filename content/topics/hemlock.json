@@ -1,0 +1,85 @@
+{
+ "id": "hemlock",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Gefleckter Schierling",
+  "en": "Poisonous: hemlock"
+ },
+ "items": [
+  {
+   "id": "hemlock.names",
+   "kind": "names",
+   "de": "Auch Echter Schierling. Englisch: hemlock. Lateinisch: Conium maculatum.",
+   "en": "German: Gefleckter Schierling, also Echter Schierling. Latin: Conium maculatum.",
+   "sources": [
+    "zivilschutz-pflanzen",
+    "giftnotruf-berlin"
+   ]
+  },
+  {
+   "drawing": "hemlock"
+  },
+  {
+   "id": "hemlock.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Blüht Juni bis September.",
+   "en": "Flowers June to September.",
+   "sources": [
+    "zivilschutz-pflanzen"
+   ]
+  },
+  {
+   "id": "hemlock.marks",
+   "kind": "fact",
+   "label": "marks",
+   "de": "Stängel kahl, zumindest unten purpurn gefleckt. Die Pflanze riecht stark nach Mäuseurin.",
+   "en": "Stem bare, purple-spotted at least low down. The plant smells strongly of mouse urine.",
+   "sources": [
+    "zivilschutz-pflanzen"
+   ]
+  },
+  {
+   "id": "hemlock.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Erst Brennen im Mund, gelähmte Zunge, heftiges Erbrechen, dann Lähmungen; am Ende tötet die Lähmung der Atmung.",
+   "en": "First burning in the mouth, a paralysed tongue, heavy vomiting, then paralysis; in the end, paralysed breathing kills.",
+   "sources": [
+    "zivilschutz-pflanzen"
+   ]
+  },
+  {
+   "id": "hemlock.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Den Giftnotruf anrufen; die Nummern stehen auf der ersten Seite.",
+   "en": "Call a poison centre; the numbers are on the first page.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "hemlock.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "hemlock.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

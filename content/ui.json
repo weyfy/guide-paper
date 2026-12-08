@@ -1,0 +1,182 @@
+{
+ "app": {
+  "de": "Guide",
+  "en": "Guide"
+ },
+ "subtitle": {
+  "de": "Erste Hilfe und Grundwissen",
+  "en": "First aid and basics"
+ },
+ "rules": {
+  "de": "Regeln: Resuscitation Council UK 2025 (die europäische Leitlinie), Deutsches Rotes Kreuz. Text von 2026-12.",
+  "en": "Rules: Resuscitation Council UK 2025 (the European guideline), German Red Cross. Text of 2026-12."
+ },
+ "course": {
+  "de": "Ersetzt keinen Erste-Hilfe-Kurs. Im Notfall zuerst 112 anrufen.",
+  "en": "Does not replace a first aid course. In an emergency, call 112 first."
+ },
+ "poison": {
+  "de": "Giftnotruf",
+  "en": "Poison centres"
+ },
+ "callRow": {
+  "de": "Was sage ich am Telefon?",
+  "en": "What to say on the call"
+ },
+ "sources": {
+  "de": "Quellen und Lizenzen",
+  "en": "Sources and licences"
+ },
+ "back": {
+  "de": "Zurück",
+  "en": "Back"
+ },
+ "home": {
+  "de": "Start",
+  "en": "Start"
+ },
+ "close": {
+  "de": "Schließen",
+  "en": "Close"
+ },
+ "turn": {
+  "de": "Drehen",
+  "en": "Turn"
+ },
+ "language": {
+  "de": "English",
+  "en": "Deutsch"
+ },
+ "page": {
+  "de": "Seite",
+  "en": "Page"
+ },
+ "of": {
+  "de": "von",
+  "en": "of"
+ },
+ "sourcesLine": {
+  "de": "Quellen:",
+  "en": "Sources:"
+ },
+ "soon": {
+  "de": "kommt bald",
+  "en": "coming soon"
+ },
+ "licenceText": {
+  "de": "Text und Knotenzeichnungen: CC BY-SA 4.0. Pflanzenzeichnungen: gemeinfrei. Ohne Gewähr: Es gilt der Haftungsausschluss der Lizenz. Lizenztext: https://creativecommons.org/licenses/by-sa/4.0/",
+  "en": "Text and knot drawings: CC BY-SA 4.0. Plant drawings: public domain. No warranty: the licence's disclaimer applies. Licence text: https://creativecommons.org/licenses/by-sa/4.0/"
+ },
+ "licenceCode": {
+  "de": "Programm: GPL-2.0-or-later.",
+  "en": "Program: GPL-2.0-or-later."
+ },
+ "howMade": {
+  "de": "Jeder Satz ist eigener kurzer Text nach einer geprüften Quelle. Die Regeln der europäischen Leitlinie 2025 wurden in der Fassung des Resuscitation Council UK gelesen, nicht im vollen Text. Wo Fachstellen sich widersprechen, gilt diese Regel; die andere steht meist darunter.",
+  "en": "Every sentence is our own short text from a checked source. The rules of the European guideline 2025 were read in the Resuscitation Council UK version, not in the full text. Where authorities differ, that rule comes first; the other is mostly shown below it."
+ },
+ "copyHead": {
+  "de": "Quellen mit freier Lizenz (übersetzt und gekürzt)",
+  "en": "Sources under a free licence (translated and shortened)"
+ },
+ "checkHead": {
+  "de": "Geprüfte Quellen (nur Fakten, kein Text übernommen)",
+  "en": "Checked sources (facts only, no text taken)"
+ },
+ "drawings": {
+  "de": "Knotenzeichnungen: eigene Skizzen, CC BY-SA 4.0. Pflanzenzeichnungen: aus alten Pflanzentafeln, gemeinfrei, zugeschnitten und verkleinert.",
+  "en": "Knot drawings: our own sketches, CC BY-SA 4.0. Plant drawings: from old botanical plates, public domain, cut and made smaller."
+ },
+ "read": {
+  "de": "gelesen",
+  "en": "read"
+ },
+ "knotNote": {
+  "de": "Skizze",
+  "en": "Sketch"
+ },
+ "prev": {
+  "de": "Vorige Seite",
+  "en": "Previous page"
+ },
+ "nextPage": {
+  "de": "Nächste Seite",
+  "en": "Next page"
+ },
+ "emergency": {
+  "de": "Notruf",
+  "en": "Emergency"
+ },
+ "lic.no open licence": {
+  "de": "keine freie Lizenz",
+  "en": "no open licence"
+ },
+ "lic.all rights reserved": {
+  "de": "alle Rechte vorbehalten",
+  "en": "all rights reserved"
+ },
+ "lic.law text": {
+  "de": "Gesetzestext",
+  "en": "law text"
+ },
+ "lic.public domain (US government work)": {
+  "de": "gemeinfrei (Werk der US-Regierung)",
+  "en": "public domain (US government work)"
+ },
+ "lab.where": {
+  "de": "Wo:",
+  "en": "Where:"
+ },
+ "lab.when": {
+  "de": "Wann:",
+  "en": "When:"
+ },
+ "lab.marks": {
+  "de": "Merkmale:",
+  "en": "Marks:"
+ },
+ "lab.eat": {
+  "de": "Essen:",
+  "en": "To eat:"
+ },
+ "lab.dose": {
+  "de": "Menge:",
+  "en": "Dose:"
+ },
+ "lab.signs": {
+  "de": "Zeichen:",
+  "en": "Signs:"
+ },
+ "lab.do": {
+  "de": "Was tun:",
+  "en": "What to do:"
+ },
+ "lookalike": {
+  "de": "Nicht verwechseln mit:",
+  "en": "Do not mistake for:"
+ },
+ "mark": {
+  "de": "Merkmal:",
+  "en": "How to tell:"
+ },
+ "bad": {
+  "de": "Wie schlimm:",
+  "en": "How bad:"
+ },
+ "drawing": {
+  "de": "Zeichnung:",
+  "en": "Drawing:"
+ },
+ "publicDomain": {
+  "de": "gemeinfrei",
+  "en": "public domain"
+ },
+ "plantDrawingsHead": {
+  "de": "Pflanzenzeichnungen (gemeinfrei)",
+  "en": "Plant drawings (public domain)"
+ },
+ "lic.public domain": {
+  "de": "gemeinfrei",
+  "en": "public domain"
+ }
+}

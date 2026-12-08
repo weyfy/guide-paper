@@ -1,0 +1,111 @@
+{
+ "id": "tick",
+ "chapter": "firstaid",
+ "title": {
+  "de": "Zecke",
+  "en": "Tick"
+ },
+ "items": [
+  {
+   "id": "tick.soon",
+   "kind": "step",
+   "de": "Die Zecke so schnell wie möglich entfernen: Je länger sie saugt, desto eher überträgt sie Borrelien.",
+   "en": "Remove the tick as fast as possible: the longer it sucks, the more likely it passes on Borrelia.",
+   "sources": [
+    "lgl-zecke"
+   ]
+  },
+  {
+   "id": "tick.grip",
+   "kind": "step",
+   "de": "Mit spitzer Pinzette oder Zeckenkarte dicht über der Haut fassen und herausziehen. Eine Lupe hilft.",
+   "en": "Grip it close to the skin with fine tweezers or a tick card and pull it out. A magnifier helps.",
+   "sources": [
+    "lgl-zecke",
+    "nhs-lyme"
+   ]
+  },
+  {
+   "id": "tick.squeeze",
+   "kind": "dont",
+   "de": "Den Körper der Zecke nicht quetschen.",
+   "en": "Do not squeeze the body of the tick.",
+   "sources": [
+    "lgl-zecke",
+    "nhs-lyme"
+   ]
+  },
+  {
+   "id": "tick.glue",
+   "kind": "dont",
+   "de": "Kein Klebstoff, kein Alkohol, kein Öl.",
+   "en": "No glue, no alcohol, no oil.",
+   "sources": [
+    "lgl-zecke"
+   ]
+  },
+  {
+   "id": "tick.notool",
+   "kind": "step",
+   "de": "Ohne Werkzeug: mit den Fingernägeln oder einem feinen Faden um die Zecke herausziehen.",
+   "en": "Without a tool: pull it out with your fingernails or a fine thread round the tick.",
+   "sources": [
+    "lgl-zecke"
+   ]
+  },
+  {
+   "id": "tick.disinfect",
+   "kind": "step",
+   "de": "Danach die Wunde gründlich desinfizieren.",
+   "en": "Then disinfect the wound well.",
+   "sources": [
+    "lgl-zecke"
+   ]
+  },
+  {
+   "id": "tick.watch",
+   "kind": "step",
+   "de": "Die Stichstelle beobachten. Bildet sich ein roter Ring darum: gleich zum Arzt.",
+   "en": "Watch the bite. If a red ring forms around it: see a doctor at once.",
+   "sources": [
+    "drk-zecke"
+   ]
+  },
+  {
+   "id": "tick.signs",
+   "kind": "step",
+   "de": "Auch bei Zeichen von Borreliose oder FSME zum Arzt.",
+   "en": "Also see a doctor if signs of Lyme disease or tick-borne encephalitis appear.",
+   "sources": [
+    "lgl-zecke"
+   ]
+  },
+  {
+   "id": "tick.rash",
+   "kind": "note",
+   "de": "Ein Ausschlag durch Borreliose zeigt sich meist nach 1 bis 4 Wochen.",
+   "en": "A Lyme disease rash usually shows within 1 to 4 weeks.",
+   "sources": [
+    "nhs-lyme"
+   ]
+  },
+  {
+   "id": "tick.hours",
+   "kind": "note",
+   "de": "Borrelien gehen meist erst nach 12 bis 24 Stunden über.",
+   "en": "Borrelia usually pass on only after 12 to 24 hours.",
+   "sources": [
+    "drk-zecke"
+   ]
+  },
+  {
+   "id": "tick.season",
+   "kind": "note",
+   "de": "Zecken sind von März bis November aktiv.",
+   "en": "Ticks are active from March to November.",
+   "sources": [
+    "drk-zecke"
+   ]
+  }
+ ]
+}

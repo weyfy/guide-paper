@@ -1,0 +1,127 @@
+{
+ "id": "chestnut",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Edelkastanie",
+  "en": "Sweet chestnut"
+ },
+ "items": [
+  {
+   "id": "chestnut.names",
+   "kind": "names",
+   "de": "Englisch: sweet chestnut. Lateinisch: Castanea sativa.",
+   "en": "German: Edelkastanie. Latin: Castanea sativa.",
+   "sources": [
+    "wikipedia-de-edelkastanie",
+    "wikipedia-en-chestnut"
+   ]
+  },
+  {
+   "drawing": "chestnut"
+  },
+  {
+   "id": "chestnut.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "Vor allem in mildem, feuchtem Klima und auf sauren Böden.",
+   "en": "Mainly in a mild, humid climate and on acid soils.",
+   "sources": [
+    "wikipedia-de-edelkastanie"
+   ]
+  },
+  {
+   "id": "chestnut.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Ernte Mitte September bis Mitte November; die Nüsse fallen im Oktober.",
+   "en": "Harvest mid-September to mid-November; the nuts fall in October.",
+   "sources": [
+    "wikipedia-en-chestnut"
+   ]
+  },
+  {
+   "id": "chestnut.marks",
+   "kind": "fact",
+   "label": "marks",
+   "de": "Braune Nüsse in einem stacheligen Fruchtbecher.",
+   "en": "Brown nuts in a spiny husk.",
+   "sources": [
+    "wikipedia-en-chestnut",
+    "wikipedia-de-edelkastanie"
+   ]
+  },
+  {
+   "id": "chestnut.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die Nüsse, gekocht oder geröstet.",
+   "en": "The nuts, cooked or roasted.",
+   "sources": [
+    "wikipedia-de-edelkastanie"
+   ]
+  },
+  {
+   "id": "chestnut.look",
+   "kind": "lookalike",
+   "de": "Rosskastanie (Aesculus hippocastanum)",
+   "en": "horse chestnut (Aesculus hippocastanum)",
+   "sources": [
+    "gizbonn-kastanie"
+   ]
+  },
+  {
+   "drawing": "horse-chestnut"
+  },
+  {
+   "id": "chestnut.look-leaf",
+   "kind": "mark",
+   "de": "Ihre Blätter sind gefingert, jedes Blättchen etwa 20 cm lang.",
+   "en": "Its leaves are fingered, each leaflet about 20 cm long.",
+   "sources": [
+    "gizbonn-kastanie"
+   ]
+  },
+  {
+   "id": "chestnut.look-own",
+   "kind": "mark",
+   "de": "Die Edelkastanie hat einfache Blätter mit gesägtem Rand; jeder Zahn endet in einer feinen Spitze.",
+   "en": "The sweet chestnut has single leaves with a toothed edge; each tooth ends in a fine point.",
+   "sources": [
+    "wikipedia-de-edelkastanie"
+   ]
+  },
+  {
+   "id": "chestnut.look-husk",
+   "kind": "mark",
+   "de": "Beide haben einen braunen Kern in stacheliger Hülle; die Blätter sind verschieden (siehe oben).",
+   "en": "Both have a brown nut in a spiny husk; the leaves differ (see above).",
+   "sources": [
+    "wikipedia-de-edelkastanie",
+    "wikipedia-en-chestnut",
+    "gizbonn-kastanie"
+   ]
+  },
+  {
+   "id": "chestnut.look-bad",
+   "kind": "bad",
+   "de": "Gering giftig: Schon eine kann Übelkeit, Bauchschmerzen und Erbrechen machen.",
+   "en": "Mildly poisonous: a single one can cause nausea, belly pain and vomiting.",
+   "sources": [
+    "gizbonn-kastanie"
+   ]
+  },
+  {
+   "id": "chestnut.look-do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Eine geschluckt: viel trinken lassen. Eine große oder mehrere: zum Arzt.",
+   "en": "One swallowed: give plenty to drink. A large one or several: see a doctor.",
+   "sources": [
+    "gizbonn-kastanie"
+   ]
+  }
+ ]
+}

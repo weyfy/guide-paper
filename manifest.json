@@ -1,0 +1,8 @@
+{
+    "id": "guidepaper",
+    "name": "Guide",
+    "loadsBackend": false,
+    "entry": "/ui/main.qml",
+    "supportsScaling": true,
+    "canHaveMultipleFrontends": false
+}

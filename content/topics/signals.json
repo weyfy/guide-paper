@@ -1,0 +1,167 @@
+{
+ "id": "signals",
+ "chapter": "basics",
+ "title": {
+  "de": "Notsignale",
+  "en": "Distress signals"
+ },
+ "items": [
+  {
+   "id": "signals.reception",
+   "kind": "step",
+   "de": "Kein Empfang: den Ort wechseln und wieder anrufen.",
+   "en": "No signal: move to another place and call again.",
+   "sources": [
+    "oesterreich-berg"
+   ]
+  },
+  {
+   "head": {
+    "de": "Alpines Notsignal",
+    "en": "Alpine distress signal"
+   }
+  },
+  {
+   "id": "signals.six",
+   "kind": "step",
+   "de": "6 Mal pro Minute ein Zeichen geben, alle 10 Sekunden: rufen, pfeifen, Licht oder Spiegel.",
+   "en": "Give a signal 6 times a minute, every 10 seconds: call, whistle, light or mirror.",
+   "sources": [
+    "wikibooks-de-notsignal",
+    "wikipedia-alpine",
+    "dav-notruf"
+   ]
+  },
+  {
+   "id": "signals.pause",
+   "kind": "step",
+   "de": "Dann 1 Minute Pause und auf Antwort achten. Dann wiederholen.",
+   "en": "Then pause for 1 minute and listen for an answer. Then repeat.",
+   "sources": [
+    "wikibooks-de-notsignal",
+    "dav-notruf"
+   ]
+  },
+  {
+   "id": "signals.reply",
+   "kind": "note",
+   "de": "Die Antwort: 3 Mal pro Minute, alle 20 Sekunden. Sie heißt: Hilfe kommt.",
+   "en": "The answer: 3 times a minute, every 20 seconds. It means: help is coming.",
+   "sources": [
+    "wikibooks-de-notsignal",
+    "dav-notruf"
+   ]
+  },
+  {
+   "id": "signals.dark",
+   "kind": "note",
+   "de": "Im Dunkeln: mit der Stirnlampe.",
+   "en": "In the dark: use a headlamp.",
+   "sources": [
+    "dav-notruf"
+   ]
+  },
+  {
+   "id": "signals.shout",
+   "kind": "note",
+   "de": "Lautes Rufen wird oft nicht gehört.",
+   "en": "Loud calling is often not heard.",
+   "sources": [
+    "wikibooks-de-notsignal"
+   ]
+  },
+  {
+   "head": {
+    "de": "Dreier-Zeichen",
+    "en": "Signs in threes"
+   }
+  },
+  {
+   "id": "signals.fires",
+   "kind": "note",
+   "de": "Drei Feuer im Dreieck oder in einer Linie, etwa 25 m auseinander, sind ein Notsignal.",
+   "en": "Three fires in a triangle or in a line, about 25 m apart, are a distress signal.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "signals.smoke",
+   "kind": "note",
+   "de": "Drei Rauchsäulen sind ein internationales Notsignal.",
+   "en": "Three columns of smoke are an international distress signal.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "id": "signals.sos",
+   "kind": "note",
+   "de": "SOS: dreimal kurz, dreimal lang, dreimal kurz.",
+   "en": "SOS: three short, three long, three short.",
+   "sources": [
+    "wikibooks-de-notsignal"
+   ]
+  },
+  {
+   "id": "signals.mirror",
+   "kind": "note",
+   "de": "An einem sonnigen Tag ist ein Spiegel das beste Signal.",
+   "en": "On a sunny day, a mirror is the best signal.",
+   "sources": [
+    "army-survival"
+   ]
+  },
+  {
+   "head": {
+    "de": "Hubschrauber",
+    "en": "Helicopter"
+   }
+  },
+  {
+   "id": "signals.wind",
+   "kind": "step",
+   "de": "Mit dem Rücken zum Wind stehen.",
+   "en": "Stand with your back to the wind.",
+   "sources": [
+    "bayern-bergrettung"
+   ]
+  },
+  {
+   "id": "signals.edge",
+   "kind": "step",
+   "de": "Am Rand des Landeplatzes stehen bleiben.",
+   "en": "Stay at the edge of the landing place.",
+   "sources": [
+    "bayern-bergrettung"
+   ]
+  },
+  {
+   "id": "signals.loose",
+   "kind": "step",
+   "de": "Auf lose Dinge achten, wie Kleidung, Rucksäcke oder Skistöcke: Sie können den Hubschrauber zum Absturz bringen.",
+   "en": "Watch out for loose things such as clothes, rucksacks or ski poles: they can bring the helicopter down.",
+   "sources": [
+    "bayern-bergrettung"
+   ]
+  },
+  {
+   "id": "signals.rotor",
+   "kind": "dont",
+   "de": "Erst hingehen, wenn die Rotoren ganz stehen oder die Besatzung es sagt.",
+   "en": "Do not go near until the rotors have fully stopped or the crew tells you.",
+   "sources": [
+    "bayern-bergrettung"
+   ]
+  },
+  {
+   "id": "signals.site",
+   "kind": "note",
+   "de": "Landeplatz: mindestens 25 x 25 m, ohne Hindernisse, keine Leitungen.",
+   "en": "Landing place: at least 25 x 25 m, free of obstacles, no wires.",
+   "sources": [
+    "bayern-bergrettung"
+   ]
+  }
+ ]
+}

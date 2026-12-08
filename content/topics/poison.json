@@ -1,0 +1,94 @@
+{
+ "id": "poison",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Vergiftung",
+  "en": "Poisoning"
+ },
+ "items": [
+  {
+   "id": "poison.112",
+   "kind": "step",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "poison.mouth",
+   "kind": "step",
+   "de": "Reste aus dem Mund nehmen, zum Beispiel von einer Pflanze.",
+   "en": "Take any remains out of the mouth, for example of a plant.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "poison.call",
+   "kind": "step",
+   "de": "Den Giftnotruf anrufen. Die Nummern stehen auf der ersten Seite.",
+   "en": "Call a poison centre. The numbers are on the first page.",
+   "sources": [
+    "bfr-giftpflanzen",
+    "bfr-giz"
+   ]
+  },
+  {
+   "id": "poison.tell",
+   "kind": "step",
+   "de": "Sagen: was, welcher Teil, wie viel, wie lange her, Alter und Gewicht.",
+   "en": "Tell them: what, which part, how much, how long ago, age and weight.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "poison.drink",
+   "kind": "step",
+   "de": "Bei Pflanzen: ein bis zwei Gläser Wasser oder Tee zu trinken geben.",
+   "en": "With plants: give one or two glasses of water or tea to drink.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "poison.milk",
+   "kind": "dont",
+   "de": "Keine Milch, kein Salzwasser.",
+   "en": "No milk, no salt water.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "poison.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "bfr-giftpflanzen",
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "poison.keep",
+   "kind": "step",
+   "de": "Giftreste und Erbrochenes aufheben.",
+   "en": "Keep the remains of the poison and any vomit.",
+   "sources": [
+    "drk-vergiftung"
+   ]
+  },
+  {
+   "id": "poison.side",
+   "kind": "step",
+   "de": "Bewusstlos, atmet: stabile Seitenlage und 112.",
+   "en": "Unconscious but breathing: recovery position and call 112.",
+   "sources": [
+    "drk-vergiftung"
+   ]
+  }
+ ]
+}

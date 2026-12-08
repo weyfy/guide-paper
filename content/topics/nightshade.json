@@ -1,0 +1,84 @@
+{
+ "id": "nightshade",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Schwarze Tollkirsche",
+  "en": "Poisonous: deadly nightshade"
+ },
+ "items": [
+  {
+   "id": "nightshade.names",
+   "kind": "names",
+   "de": "Englisch: deadly nightshade. Lateinisch: Atropa belladonna.",
+   "en": "German: Schwarze Tollkirsche. Latin: Atropa belladonna.",
+   "sources": [
+    "wikipedia-de-tollkirsche"
+   ]
+  },
+  {
+   "drawing": "nightshade"
+  },
+  {
+   "id": "nightshade.marks",
+   "kind": "fact",
+   "label": "marks",
+   "de": "Fünf Kelchlappen liegen wie ein Stern um die schwarze Beere von 10 bis 15 mm.",
+   "en": "Five calyx lobes sit like a star around the black berry of 10 to 15 mm.",
+   "sources": [
+    "toxinfo-beeren"
+   ]
+  },
+  {
+   "id": "nightshade.dose",
+   "kind": "fact",
+   "label": "dose",
+   "de": "Schon eine Beere macht einem Kleinkind deutliche Beschwerden.",
+   "en": "One berry is enough for clear symptoms in a small child.",
+   "sources": [
+    "toxinfo-beeren"
+   ]
+  },
+  {
+   "id": "nightshade.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Schwere Beschwerden können schnell einsetzen.",
+   "en": "Severe symptoms can start quickly.",
+   "sources": [
+    "toxinfo-beeren"
+   ]
+  },
+  {
+   "id": "nightshade.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Den Giftnotruf anrufen; die Nummern stehen auf der ersten Seite.",
+   "en": "Call a poison centre; the numbers are on the first page.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "nightshade.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "nightshade.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

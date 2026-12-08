@@ -1,0 +1,74 @@
+{
+ "id": "foxglove",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Roter Fingerhut",
+  "en": "Poisonous: foxglove"
+ },
+ "items": [
+  {
+   "id": "foxglove.names",
+   "kind": "names",
+   "de": "Englisch: foxglove. Lateinisch: Digitalis purpurea.",
+   "en": "German: Roter Fingerhut. Latin: Digitalis purpurea.",
+   "sources": [
+    "gizbonn-fingerhut"
+   ]
+  },
+  {
+   "drawing": "foxglove"
+  },
+  {
+   "id": "foxglove.dose",
+   "kind": "fact",
+   "label": "dose",
+   "de": "Die Menge schwankt stark; laut Fachliteratur können bei Erwachsenen schon 2 bis 3 getrocknete Blätter tödlich sein.",
+   "en": "It varies a lot; the literature says 2 to 3 dried leaves can already kill an adult.",
+   "sources": [
+    "gizbonn-fingerhut"
+   ]
+  },
+  {
+   "id": "foxglove.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Schon früh Übelkeit, Erbrechen und Durchfall. Dazu schwere Herzrhythmusstörungen, Sehstörungen, Delir, Halluzinationen.",
+   "en": "Early on nausea, vomiting and diarrhoea. Also severe heart rhythm problems, poor sight, delirium, hallucinations.",
+   "sources": [
+    "gizbonn-fingerhut"
+   ]
+  },
+  {
+   "id": "foxglove.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Zu trinken geben. Auch nach kleinen Mengen sofort zum Arzt oder ins Krankenhaus.",
+   "en": "Give fluids. Even after small amounts, see a doctor or go to hospital at once.",
+   "sources": [
+    "gizbonn-fingerhut"
+   ]
+  },
+  {
+   "id": "foxglove.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "foxglove.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

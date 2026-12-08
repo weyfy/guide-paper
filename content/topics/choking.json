@@ -1,0 +1,139 @@
+{
+ "id": "choking",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Ersticken",
+  "en": "Choking"
+ },
+ "items": [
+  {
+   "id": "choking.blows",
+   "kind": "step",
+   "de": "Kann die Person nicht husten oder hilft das Husten nicht: bis zu 5 Schläge zwischen die Schulterblätter.",
+   "en": "If the person cannot cough or the cough does not help: up to 5 blows between the shoulder blades.",
+   "sources": [
+    "rcuk-fa",
+    "drk-ersticken"
+   ]
+  },
+  {
+   "id": "choking.thrusts",
+   "kind": "step",
+   "de": "Helfen die Schläge nicht: bis zu 5 Oberbauchstöße.",
+   "en": "If the blows do not help: up to 5 abdominal thrusts.",
+   "sources": [
+    "rcuk-fa",
+    "drk-ersticken"
+   ]
+  },
+  {
+   "id": "choking.fist",
+   "kind": "note",
+   "de": "Dafür eine Faust in den Oberbauch legen, zwischen Nabel und Ende des Brustbeins. Kräftig nach hinten oben ziehen.",
+   "en": "For this, put a fist on the upper belly, between the navel and the end of the breastbone. Pull hard inwards and upwards.",
+   "sources": [
+    "drk-ersticken"
+   ]
+  },
+  {
+   "id": "choking.call",
+   "kind": "step",
+   "de": "Noch nicht frei: 112 rufen und weiter wechseln, 5 Schläge und 5 Stöße.",
+   "en": "Still blocked: call 112 and keep going, 5 blows and 5 thrusts in turn.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "choking.until",
+   "kind": "note",
+   "de": "Bis die Atemwege frei sind oder die Person nicht mehr reagiert.",
+   "en": "Until the airway is clear or the person stops responding.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "choking.unresp",
+   "kind": "step",
+   "de": "Reagiert die Person nicht mehr: 112 rufen, falls noch nicht geschehen, und mit der Wiederbelebung beginnen.",
+   "en": "If the person stops responding: call 112 if not done yet, and start CPR.",
+   "sources": [
+    "rcuk-fa",
+    "drk-ersticken"
+   ]
+  },
+  {
+   "head": {
+    "de": "Säugling",
+    "en": "Baby"
+   },
+   "call": true
+  },
+  {
+   "id": "choking.baby-call",
+   "kind": "step",
+   "de": "112 rufen oder rufen lassen.",
+   "en": "Call 112, or have someone call.",
+   "sources": [
+    "rcuk-pbls",
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "choking.baby-arm",
+   "kind": "step",
+   "de": "Kann der Säugling nicht husten: ihn bäuchlings auf den Unterarm legen, den Arm auf dem Bein. Den Kopf mit der Hand stützen, tiefer als die Brust.",
+   "en": "If the baby cannot cough: lay it face down on your forearm, the arm resting on your leg. Support the head with your hand, lower than the chest.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "choking.baby-blows",
+   "kind": "step",
+   "de": "Bis zu 5 kräftige Schläge zwischen die Schulterblätter.",
+   "en": "Up to 5 sharp blows between the shoulder blades.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "choking.baby",
+   "kind": "step",
+   "de": "Helfen die Schläge nicht: den Säugling auf den Rücken drehen, auf die Knie legen. Bis zu 5 Brustkorbstöße mit beiden Daumen, die Hände um den Brustkorb.",
+   "en": "If they do not help: turn the baby onto its back, on your knees. Up to 5 chest thrusts with both thumbs, hands round the chest.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "choking.baby-again",
+   "kind": "step",
+   "de": "Noch nicht frei: abwechselnd bis zu 5 Schläge und 5 Stöße.",
+   "en": "Still blocked: up to 5 blows and 5 thrusts in turn.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "choking.baby-stop",
+   "kind": "note",
+   "de": "Schläge und Stöße sofort beenden, sobald der Säugling hustet, laut atmet oder schreit.",
+   "en": "Stop the blows and thrusts at once if the baby coughs, breathes loudly or cries.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "choking.baby-cpr",
+   "kind": "step",
+   "de": "Reagiert der Säugling nicht mehr: 112 rufen, falls noch nicht geschehen, und wiederbeleben, zuerst 5 Mal beatmen.",
+   "en": "If the baby stops responding: call 112 if not done yet, and start CPR with 5 rescue breaths.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  }
+ ]
+}

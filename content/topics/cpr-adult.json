@@ -1,0 +1,134 @@
+{
+ "id": "cpr-adult",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Wiederbelebung: Erwachsene",
+  "en": "CPR: adults"
+ },
+ "items": [
+  {
+   "id": "cpr-adult.when",
+   "kind": "note",
+   "de": "Reagiert die Person nicht und atmet nicht normal, ist es ein Herzstillstand.",
+   "en": "If the person does not respond and does not breathe normally, it is cardiac arrest.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.gasp",
+   "kind": "note",
+   "de": "Auch langsames, mühsames Atmen oder Schnappatmung zählt dazu.",
+   "en": "Slow, laboured breathing or gasping counts as well.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.call",
+   "kind": "step",
+   "de": "Handy auf Lautsprecher stellen und sofort 112 anrufen.",
+   "en": "Put the mobile on speaker and call 112 at once.",
+   "sources": [
+    "rcuk-bls",
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.fetch",
+   "kind": "step",
+   "de": "Ist ein Defibrillator (AED) in der Nähe: holen lassen, anlegen und seinen Ansagen folgen.",
+   "en": "If there is a defibrillator (AED) nearby: have someone fetch it, attach it and follow its spoken instructions.",
+   "sources": [
+    "drk-hlw",
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.alone",
+   "kind": "dont",
+   "de": "Allein: für den AED nicht mit dem Drücken aufhören.",
+   "en": "Alone: do not stop pressing to fetch an AED.",
+   "sources": [
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.hand",
+   "kind": "step",
+   "de": "Den Handballen auf die untere Hälfte des Brustbeins legen, in die Mitte der Brust.",
+   "en": "Put the heel of your hand on the lower half of the breastbone, in the middle of the chest.",
+   "sources": [
+    "rcuk-bls",
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.depth",
+   "kind": "step",
+   "de": "Mindestens 5 cm und höchstens 6 cm tief drücken.",
+   "en": "Press at least 5 cm and at most 6 cm deep.",
+   "sources": [
+    "rcuk-bls",
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.rate",
+   "kind": "step",
+   "de": "100 bis 120 Mal pro Minute drücken, mit so wenig Pausen wie möglich.",
+   "en": "Press 100 to 120 times a minute, with as few breaks as possible.",
+   "sources": [
+    "rcuk-bls",
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.recoil",
+   "kind": "step",
+   "de": "Die Brust nach jedem Drücken ganz zurückkommen lassen.",
+   "en": "Let the chest come fully back up after each push.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.lean",
+   "kind": "dont",
+   "de": "Nicht auf der Brust abstützen.",
+   "en": "Do not lean on the chest.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.trained",
+   "kind": "step",
+   "de": "Wer Beatmen gelernt hat: 30 Mal drücken, dann 2 Mal beatmen, im Wechsel.",
+   "en": "If you learnt rescue breaths: 30 pushes, then 2 breaths, in turn.",
+   "sources": [
+    "rcuk-bls",
+    "drk-hlw"
+   ]
+  },
+  {
+   "id": "cpr-adult.untrained",
+   "kind": "step",
+   "de": "Wer es nicht gelernt hat: ohne Pause nur drücken.",
+   "en": "If you did not learn it: only push, without a break.",
+   "sources": [
+    "rcuk-bls"
+   ]
+  },
+  {
+   "id": "cpr-adult.aed",
+   "kind": "note",
+   "de": "Jeder kann einen Defibrillator (AED) benutzen.",
+   "en": "Anyone can use a defibrillator (AED).",
+   "sources": [
+    "rcuk-bls"
+   ]
+  }
+ ]
+}

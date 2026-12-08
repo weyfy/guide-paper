@@ -1,0 +1,113 @@
+{
+ "id": "burns",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Verbrennung",
+  "en": "Burns"
+ },
+ "items": [
+  {
+   "id": "burns.fire",
+   "kind": "step",
+   "de": "Brennt die Kleidung: sofort löschen. Die Person aufhalten, mit Wasser übergießen, mit einer Decke die Flammen ersticken oder sie am Boden wälzen.",
+   "en": "If clothing is on fire: put it out at once. Stop the person, pour water over them, smother the flames with a blanket, or roll them on the ground.",
+   "sources": [
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.away",
+   "kind": "step",
+   "de": "Die Person von der Hitzequelle wegbringen.",
+   "en": "Move the person away from the source of heat.",
+   "sources": [
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.call",
+   "kind": "step",
+   "de": "112 rufen bei großer oder tiefer Verbrennung, im Gesicht, an Genitalien oder Gesäß, durch Säure, Chemie oder Strom.",
+   "en": "Call 112 for a large or deep burn, a burn on the face, genitals or bottom, or one caused by acid, chemicals or electricity.",
+   "sources": [
+    "nhs-burns",
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.cool",
+   "kind": "step",
+   "de": "Gleich kühlen: 20 Minuten oder länger, mit kühlem bis kaltem Wasser, nicht mit Eiswasser.",
+   "en": "Cool at once with cool or cold, not icy, water for at least 20 minutes.",
+   "sources": [
+    "drk-verbrennungen",
+    "nhs-burns"
+   ]
+  },
+  {
+   "id": "burns.soon",
+   "kind": "note",
+   "de": "So bald wie möglich, innerhalb von 3 Stunden.",
+   "en": "As soon as possible, within 3 hours.",
+   "sources": [
+    "nhs-burns"
+   ]
+  },
+  {
+   "id": "burns.care",
+   "kind": "note",
+   "de": "Vorsicht bei großen Verbrennungen und bei Säuglingen und Kleinkindern: Sie kühlen leicht aus.",
+   "en": "Take care with large burns and with babies and small children: they get too cold easily.",
+   "sources": [
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.clothes",
+   "kind": "step",
+   "de": "Kleidung und Schmuck nahe der Verbrennung abnehmen, aber nichts, was an der Haut klebt.",
+   "en": "Take off clothing and jewellery near the burn, but nothing that is stuck to the skin.",
+   "sources": [
+    "nhs-burns",
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.cover",
+   "kind": "step",
+   "de": "Frischhaltefolie lose auf die Verbrennung legen.",
+   "en": "Lay cling film loosely over the burn.",
+   "sources": [
+    "nhs-burns"
+   ]
+  },
+  {
+   "id": "burns.wrap",
+   "kind": "dont",
+   "de": "Die Folie nicht herumwickeln.",
+   "en": "Do not wrap the film around the burn.",
+   "sources": [
+    "nhs-burns"
+   ]
+  },
+  {
+   "id": "burns.home",
+   "kind": "dont",
+   "de": "Keine Hausmittel.",
+   "en": "No home remedies.",
+   "sources": [
+    "drk-verbrennungen"
+   ]
+  },
+  {
+   "id": "burns.blister",
+   "kind": "dont",
+   "de": "Brandblasen nicht öffnen.",
+   "en": "Do not open blisters.",
+   "sources": [
+    "drk-verbrennungen"
+   ]
+  }
+ ]
+}

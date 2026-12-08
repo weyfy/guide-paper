@@ -1,0 +1,86 @@
+{
+ "id": "shock",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Schock",
+  "en": "Shock"
+ },
+ "items": [
+  {
+   "id": "shock.signs",
+   "kind": "note",
+   "de": "Zeichen: unruhig, ängstlich, nervös; blasse Haut; kalte, oft nasse Haut; Frieren, Zittern.",
+   "en": "Signs: restless, anxious, nervous; pale skin; cold, often sweaty skin; feeling cold, shivering.",
+   "sources": [
+    "drk-sachsen-schock"
+   ]
+  },
+  {
+   "id": "shock.later",
+   "kind": "note",
+   "de": "Später: ruhig, teilnahmslos, vielleicht bewusstlos.",
+   "en": "Later: calm, listless, perhaps unconscious.",
+   "sources": [
+    "drk-sachsen-schock"
+   ]
+  },
+  {
+   "id": "shock.call",
+   "kind": "step",
+   "de": "112 rufen.",
+   "en": "Call 112.",
+   "sources": [
+    "drk-sachsen-schock"
+   ]
+  },
+  {
+   "id": "shock.lie",
+   "kind": "step",
+   "de": "Ist die Person wach: hinlegen, die Beine hoch lagern, zudecken. Einen gebrochenen Knochen dabei nicht bewegen und die Person zu keiner Lage zwingen. Nach einem Unfall den Hals so wenig wie möglich bewegen.",
+   "en": "If the person is awake: lay them down, raise the legs, cover them. Do not move a broken bone to do so, and never force the person into a position. After an accident, move the neck as little as possible.",
+   "sources": [
+    "drk-sachsen-schock",
+    "drk-knochen",
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "shock.blanket",
+   "kind": "step",
+   "de": "Rettungsdecke: die silberne Seite zur Person.",
+   "en": "Rescue blanket: the silver side towards the person.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "shock.calm",
+   "kind": "step",
+   "de": "Aufregung vermeiden. Die Person wenn nötig abschirmen.",
+   "en": "Avoid excitement. Shield the person if needed.",
+   "sources": [
+    "drk-sachsen-schock"
+   ]
+  },
+  {
+   "id": "shock.unconscious",
+   "kind": "step",
+   "de": "Bewusstlos, atmet normal: stabile Seitenlage, aber nicht nach einem Unfall oder bei einer Verletzung.",
+   "en": "Unconscious, breathing normally: recovery position, but not after an accident or with an injury.",
+   "sources": [
+    "drk-sachsen-schock",
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "shock.cpr",
+   "kind": "step",
+   "de": "Bewusstlos und keine normale Atmung: Wiederbelebung.",
+   "en": "Unconscious and not breathing normally: CPR.",
+   "sources": [
+    "drk-sachsen-schock"
+   ]
+  }
+ ]
+}

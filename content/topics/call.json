@@ -1,0 +1,142 @@
+{
+ "id": "call",
+ "chapter": "start",
+ "title": {
+  "de": "Der Notruf",
+  "en": "The emergency call"
+ },
+ "items": [
+  {
+   "id": "call.speaker",
+   "kind": "step",
+   "de": "Handy auf Lautsprecher stellen und sofort 112 anrufen.",
+   "en": "Put the mobile on speaker and call 112 at once.",
+   "sources": [
+    "rcuk-bls",
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "call.where",
+   "kind": "step",
+   "de": "Sagen, wo: Ort, Straße, Hausnummer, wenn nötig Gebäude oder Stockwerk.",
+   "en": "Say where: town, street, house number, and the building or floor if needed.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "call.what",
+   "kind": "step",
+   "de": "Sagen, was passiert ist, wie viele verletzt oder krank sind und was sie haben.",
+   "en": "Say what happened, how many are hurt or ill, and what is wrong with them.",
+   "sources": [
+    "gesund-erste-hilfe"
+   ]
+  },
+  {
+   "id": "call.wait",
+   "kind": "step",
+   "de": "Auf Fragen warten und sie beantworten.",
+   "en": "Wait for the questions and answer them.",
+   "sources": [
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "call.hangup",
+   "kind": "dont",
+   "de": "Nicht auflegen, bevor die Leitstelle das Gespräch beendet.",
+   "en": "Do not hang up before the control centre ends the call.",
+   "sources": [
+    "drk-notruf",
+    "oesterreich-berg"
+   ]
+  },
+  {
+   "id": "call.free",
+   "kind": "note",
+   "de": "Danach nicht mehr telefonieren: Die Leitung bleibt frei für Rückrufe.",
+   "en": "Afterwards make no other calls: keep the line free for call-backs.",
+   "sources": [
+    "dav-notruf"
+   ]
+  },
+  {
+   "head": {
+    "de": "Giftnotruf",
+    "en": "Poison centre"
+   }
+  },
+  {
+   "id": "call.poison",
+   "kind": "step",
+   "de": "Bei Vergiftung den Giftnotruf anrufen. Die Nummern stehen auf der ersten Seite.",
+   "en": "For poisoning, call a poison centre. The numbers are on the first page.",
+   "sources": [
+    "bfr-giftpflanzen",
+    "bfr-giz"
+   ]
+  },
+  {
+   "id": "call.poison-112",
+   "kind": "step",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "call.seven",
+   "kind": "note",
+   "de": "In Deutschland gibt es sieben regionale Giftnotrufe.",
+   "en": "Germany has seven regional poison centres.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "call.erfurt",
+   "kind": "note",
+   "de": "Erfurt: Mecklenburg-Vorpommern, Sachsen, Sachsen-Anhalt, Thüringen.",
+   "en": "Erfurt: Mecklenburg-Western Pomerania, Saxony, Saxony-Anhalt, Thuringia.",
+   "sources": [
+    "bfr-giz"
+   ]
+  },
+  {
+   "id": "call.goettingen",
+   "kind": "note",
+   "de": "Göttingen: Bremen, Hamburg, Niedersachsen, Schleswig-Holstein.",
+   "en": "Göttingen: Bremen, Hamburg, Lower Saxony, Schleswig-Holstein.",
+   "sources": [
+    "bfr-giz"
+   ]
+  },
+  {
+   "id": "call.mainz",
+   "kind": "note",
+   "de": "Mainz: Rheinland-Pfalz, Hessen, Saarland.",
+   "en": "Mainz: Rhineland-Palatinate, Hesse, Saarland.",
+   "sources": [
+    "bfr-giz"
+   ]
+  },
+  {
+   "head": {
+    "de": "In den Bergen",
+    "en": "In the mountains"
+   }
+  },
+  {
+   "id": "call.austria",
+   "kind": "note",
+   "de": "In Österreich: Alpin-Notruf 140.",
+   "en": "In Austria: alpine emergency number 140.",
+   "sources": [
+    "oesterreich-berg"
+   ]
+  }
+ ]
+}

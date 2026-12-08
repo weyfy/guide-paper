@@ -1,0 +1,93 @@
+{
+ "id": "monkshood",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Blauer Eisenhut",
+  "en": "Poisonous: monkshood"
+ },
+ "items": [
+  {
+   "id": "monkshood.names",
+   "kind": "names",
+   "de": "Englisch: monkshood. Lateinisch: Aconitum napellus.",
+   "en": "German: Blauer Eisenhut. Latin: Aconitum napellus.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  },
+  {
+   "drawing": "monkshood"
+  },
+  {
+   "id": "monkshood.dose",
+   "kind": "fact",
+   "label": "dose",
+   "de": "Sehr giftig: Schon wenige Gramm der Pflanze können lebensbedrohlich sein.",
+   "en": "Very poisonous: a few grams of the plant can already threaten life.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  },
+  {
+   "id": "monkshood.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Nach 10 bis 20 Minuten Brennen und Kribbeln im Mund, dann Taubheit, starkes Erbrechen, Durchfall, Sehstörungen, Lähmungen.",
+   "en": "After 10 to 20 minutes burning and tingling in the mouth, then numbness, heavy vomiting, diarrhoea, poor sight, paralysis.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  },
+  {
+   "id": "monkshood.heart",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Auch Herzrhythmusstörungen und Atemlähmung.",
+   "en": "Also heart rhythm problems and paralysed breathing.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  },
+  {
+   "id": "monkshood.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Schon bei Verdacht: sofort ins nächste Krankenhaus, mit Kindern in eine Kinderklinik.",
+   "en": "Even on suspicion: go at once to the nearest hospital; with a child, to a children’s hospital.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  },
+  {
+   "id": "monkshood.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "monkshood.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  },
+  {
+   "id": "monkshood.flowers",
+   "kind": "dont",
+   "de": "Kinder nicht mit den Blüten spielen lassen: Das Gift geht auch durch Haut und Schleimhaut.",
+   "en": "Do not let children play with the flowers: the poison also passes through skin and mucous membranes.",
+   "sources": [
+    "gizbonn-eisenhut"
+   ]
+  }
+ ]
+}

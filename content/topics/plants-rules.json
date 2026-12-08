@@ -1,0 +1,113 @@
+{
+ "id": "plants-rules",
+ "chapter": "plants",
+ "title": {
+  "de": "Wildpflanzen: Regeln",
+  "en": "Wild plants: rules"
+ },
+ "items": [
+  {
+   "id": "plants-rules.know",
+   "kind": "note",
+   "de": "Nur Pflanzen zum Essen sammeln, die man sicher von giftigen unterscheiden kann.",
+   "en": "Only pick plants to eat that you can tell apart from poisonous ones for certain.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "plants-rules.doubt",
+   "kind": "dont",
+   "de": "Im Zweifel selbst gesammelte Kräuter und Pflanzen nicht essen.",
+   "en": "When in doubt, do not eat herbs and plants you picked yourself.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "plants-rules.mixup",
+   "kind": "note",
+   "de": "Essbare Pflanzen lassen sich mit giftigen verwechseln, zum Beispiel die Heidelbeere mit der giftigen Tollkirsche.",
+   "en": "Edible plants can be mistaken for poisonous ones, for example bilberry for the poisonous deadly nightshade.",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "head": {
+    "de": "Fuchsbandwurm",
+    "en": "Fox tapeworm"
+   }
+  },
+  {
+   "id": "plants-rules.rare",
+   "kind": "note",
+   "de": "Ein Befall des Menschen ist sehr selten, aber dann lebensgefährlich.",
+   "en": "In people it is very rare, but then life-threatening.",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  },
+  {
+   "id": "plants-rules.wash",
+   "kind": "step",
+   "de": "Beeren, Kräuter und Fallobst vor dem Essen immer gründlich waschen.",
+   "en": "Always wash berries, herbs and fallen fruit well before eating them.",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  },
+  {
+   "id": "plants-rules.heat",
+   "kind": "step",
+   "de": "Erhitzen über 60 °C ist das Sicherste: kochen, braten oder backen.",
+   "en": "Heating above 60 °C is safest: boil, fry or bake.",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  },
+  {
+   "id": "plants-rules.freeze",
+   "kind": "note",
+   "de": "Einfrieren, Desinfizieren oder Einlegen in Alkohol töten den Erreger nicht. Erst mehrere Tage bei −80 °C machen ihn unschädlich.",
+   "en": "Freezing, disinfecting or putting it in alcohol do not kill it. Only several days at −80 °C make it harmless.",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  },
+  {
+   "head": {
+    "de": "Nach dem Essen einer Giftpflanze",
+    "en": "After eating a poisonous plant"
+   }
+  },
+  {
+   "id": "plants-rules.112",
+   "kind": "step",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "plants-rules.call",
+   "kind": "step",
+   "de": "Sonst den Giftnotruf anrufen; die Nummern stehen auf der ersten Seite.",
+   "en": "Otherwise call a poison centre; the numbers are on the first page.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "plants-rules.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

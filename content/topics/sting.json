@@ -1,0 +1,109 @@
+{
+ "id": "sting",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Stich und allergische Reaktion",
+  "en": "Sting and allergic reaction"
+ },
+ "items": [
+  {
+   "id": "sting.out",
+   "kind": "step",
+   "de": "Den Stachel mit dem Fingernagel oder einer Karte seitlich wegschaben.",
+   "en": "Scrape the sting out sideways with a fingernail or a card.",
+   "sources": [
+    "nhs-insect",
+    "drk-insekten"
+   ]
+  },
+  {
+   "id": "sting.sac",
+   "kind": "dont",
+   "de": "Nicht auf den Giftsack drücken.",
+   "en": "Do not press on the venom sac.",
+   "sources": [
+    "drk-insekten"
+   ]
+  },
+  {
+   "id": "sting.mouth",
+   "kind": "step",
+   "de": "Stich im Mund oder Rachen: sofort 112 rufen.",
+   "en": "Sting in the mouth or throat: call 112 at once.",
+   "sources": [
+    "drk-insekten"
+   ]
+  },
+  {
+   "id": "sting.ice",
+   "kind": "step",
+   "de": "Bis Hilfe kommt: Eis lutschen lassen, wenn die Person schlucken kann, und den Hals von außen kühlen, die Kühlung nicht direkt auf die Haut.",
+   "en": "Until help comes: let the person suck ice if they can swallow, and cool the neck from outside, but not straight on the skin.",
+   "sources": [
+    "drk-insekten"
+   ]
+  },
+  {
+   "head": {
+    "de": "Schwere allergische Reaktion",
+    "en": "Severe allergic reaction"
+   },
+   "call": true
+  },
+  {
+   "id": "sting.signs",
+   "kind": "note",
+   "de": "Warnzeichen: Lippen, Mund, Rachen oder Zunge schwellen plötzlich an. Sehr schnelles oder schweres Atmen. Mühe beim Schlucken.",
+   "en": "Warning signs: lips, mouth, throat or tongue suddenly swell. Very fast breathing or struggling to breathe. Struggling to swallow.",
+   "sources": [
+    "nhs-insect"
+   ]
+  },
+  {
+   "id": "sting.call",
+   "kind": "step",
+   "de": "Sofort 112 rufen.",
+   "en": "Call 112 at once.",
+   "sources": [
+    "drk-insekten"
+   ]
+  },
+  {
+   "id": "sting.lie",
+   "kind": "step",
+   "de": "Die Person hinlegen. Hat sie Atemnot: aufsitzen lassen, die Beine ausgestreckt.",
+   "en": "Lay the person down. If breathing is hard: let them sit up with the legs stretched out.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "sting.pen",
+   "kind": "step",
+   "de": "Hat die Person einen Adrenalin-Autoinjektor: sofort in die Außenseite des Oberschenkels.",
+   "en": "If the person has an adrenaline auto-injector: use it at once, into the outer thigh.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "sting.second",
+   "kind": "step",
+   "de": "Nach 5 Minuten nicht besser: eine zweite Dosis, am besten ins andere Bein.",
+   "en": "No better after 5 minutes: a second dose, ideally into the other leg.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "sting.unconscious",
+   "kind": "step",
+   "de": "Bewusstlos: stabile Seitenlage. Keine normale Atmung: Wiederbelebung.",
+   "en": "Unconscious: recovery position. Not breathing normally: CPR.",
+   "sources": [
+    "drk-insekten"
+   ]
+  }
+ ]
+}

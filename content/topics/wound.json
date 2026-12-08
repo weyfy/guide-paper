@@ -1,0 +1,85 @@
+{
+ "id": "wound",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Wunde",
+  "en": "Wound"
+ },
+ "items": [
+  {
+   "id": "wound.cover",
+   "kind": "step",
+   "de": "Die Wunde keimfrei bedecken.",
+   "en": "Cover the wound with a sterile dressing.",
+   "sources": [
+    "drk-wunde"
+   ]
+  },
+  {
+   "id": "wound.call",
+   "kind": "step",
+   "de": "112 rufen, wenn die Blutung nicht aufhört oder hellrot stoßweise spritzt, die Stelle taub ist oder sich schwer bewegen lässt. Ebenso bei einem schlimmen Schnitt im Gesicht oder in der Handfläche, einer sehr großen oder tiefen Wunde oder wenn etwas darin steckt.",
+   "en": "Call 112 if the bleeding does not stop or bright red blood spurts out, or if the area goes numb or is hard to move. Also for a bad cut on the face or palm, a very large or deep wound, or something stuck in it.",
+   "sources": [
+    "nhs-cuts",
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "wound.object",
+   "kind": "dont",
+   "de": "Fremdkörper nicht entfernen. Das macht der Arzt.",
+   "en": "Do not remove objects in the wound. A doctor does that.",
+   "sources": [
+    "drk-wunde"
+   ]
+  },
+  {
+   "id": "wound.tight",
+   "kind": "step",
+   "de": "Verband nicht zu fest: Die Haut hinter dem Verband 5 Sekunden drücken, bis sie blass ist. Die Farbe muss in 2 Sekunden zurückkommen.",
+   "en": "Bandage not too tight: press the skin beyond it for 5 seconds until it is pale. The colour must come back within 2 seconds.",
+   "sources": [
+    "nhs-cuts"
+   ]
+  },
+  {
+   "id": "wound.tetanus",
+   "kind": "note",
+   "de": "An den Tetanusschutz denken.",
+   "en": "Think of tetanus protection.",
+   "sources": [
+    "drk-wunde"
+   ]
+  },
+  {
+   "id": "wound.erc",
+   "kind": "note",
+   "de": "Wunde säubern: zwei Fachstellen sagen Verschiedenes.",
+   "en": "Cleaning a wound: two authorities differ.",
+   "sources": [
+    "drk-wunde",
+    "nhs-cuts"
+   ]
+  },
+  {
+   "id": "wound.drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: die Wunde so keimfrei bedecken, wie man sie vorfindet.",
+   "en": "German Red Cross: cover the wound with a sterile dressing as you find it.",
+   "sources": [
+    "drk-wunde"
+   ]
+  },
+  {
+   "id": "wound.nhs",
+   "kind": "other",
+   "de": "NHS (Großbritannien): kleine Wunden mit Leitungs- oder Flaschenwasser ausspülen.",
+   "en": "NHS (UK): rinse small cuts with tap or bottled water.",
+   "sources": [
+    "nhs-cuts"
+   ]
+  }
+ ]
+}

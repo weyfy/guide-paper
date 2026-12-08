@@ -1,0 +1,65 @@
+{
+ "id": "bittersweet",
+ "chapter": "plants",
+ "plant": {
+  "eat": false
+ },
+ "title": {
+  "de": "Giftig: Bittersüßer Nachtschatten",
+  "en": "Poisonous: bittersweet"
+ },
+ "items": [
+  {
+   "id": "bittersweet.names",
+   "kind": "names",
+   "de": "Englisch: bittersweet. Lateinisch: Solanum dulcamara.",
+   "en": "German: Bittersüßer Nachtschatten. Latin: Solanum dulcamara.",
+   "sources": [
+    "gizbonn-nachtschatten"
+   ]
+  },
+  {
+   "drawing": "bittersweet"
+  },
+  {
+   "id": "bittersweet.signs",
+   "kind": "fact",
+   "label": "signs",
+   "de": "Erbrechen mit Durchfall, Kopfschmerz, weite Pupillen, schneller Puls.",
+   "en": "Vomiting with diarrhoea, headache, wide pupils, fast pulse.",
+   "sources": [
+    "gizbonn-nachtschatten"
+   ]
+  },
+  {
+   "id": "bittersweet.do",
+   "kind": "fact",
+   "label": "do",
+   "de": "Den Giftnotruf anrufen; die Nummern stehen auf der ersten Seite.",
+   "en": "Call a poison centre; the numbers are on the first page.",
+   "sources": [
+    "gizbonn-nachtschatten",
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "bittersweet.112",
+   "kind": "note",
+   "de": "Bei Atemnot, Bewusstlosigkeit, Herz- oder Atemstillstand: sofort 112.",
+   "en": "With breathlessness, unconsciousness, or heart or breathing arrest: call 112 at once.",
+   "sources": [
+    "gesund-vergiftung"
+   ]
+  },
+  {
+   "id": "bittersweet.vomit",
+   "kind": "dont",
+   "de": "Kein Erbrechen auslösen.",
+   "en": "Do not make the person vomit.",
+   "sources": [
+    "gesund-vergiftung",
+    "giftnotruf-berlin"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "id": "knots",
+ "chapter": "basics",
+ "title": {
+  "de": "Fünf Knoten",
+  "en": "Five knots"
+ },
+ "items": [
+  {
+   "id": "knots.bowline",
+   "kind": "knot",
+   "picture": "bowline",
+   "de": "Palstek: macht eine Schlaufe.",
+   "en": "Bowline: makes a loop.",
+   "sources": [
+    "wikibooks-en-knots",
+    "survival-manual-cc0"
+   ]
+  },
+  {
+   "id": "knots.reef",
+   "kind": "knot",
+   "picture": "reef",
+   "de": "Kreuzknoten: verbindet zwei Enden.",
+   "en": "Reef knot (square knot): joins two ends.",
+   "sources": [
+    "wikibooks-en-knots",
+    "survival-manual-cc0"
+   ]
+  },
+  {
+   "id": "knots.sheet",
+   "kind": "knot",
+   "picture": "sheet",
+   "de": "Schotstek: verbindet zwei Seile.",
+   "en": "Sheet bend: joins two ropes.",
+   "sources": [
+    "wikibooks-en-knots",
+    "survival-manual-cc0"
+   ]
+  },
+  {
+   "id": "knots.hitch",
+   "kind": "knot",
+   "picture": "hitch",
+   "de": "Rundtörn mit zwei halben Schlägen: macht ein Seil an einem Pfosten fest.",
+   "en": "Round turn and two half hitches: ties a rope to a post.",
+   "sources": [
+    "wikibooks-en-knots",
+    "survival-manual-cc0"
+   ]
+  },
+  {
+   "id": "knots.eight",
+   "kind": "knot",
+   "picture": "eight",
+   "de": "Achterknoten: ein Stopper am Seilende.",
+   "en": "Figure-eight knot: a stopper at the end of a rope.",
+   "sources": [
+    "wikibooks-en-knots",
+    "survival-manual-cc0"
+   ]
+  }
+ ]
+}

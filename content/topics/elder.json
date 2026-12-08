@@ -1,0 +1,177 @@
+{
+ "id": "elder",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Schwarzer Holunder",
+  "en": "Elder"
+ },
+ "items": [
+  {
+   "id": "elder.names",
+   "kind": "names",
+   "de": "Englisch: elder. Lateinisch: Sambucus nigra.",
+   "en": "German: Schwarzer Holunder. Latin: Sambucus nigra.",
+   "sources": [
+    "wikipedia-de-holunder",
+    "wikipedia-en-elder"
+   ]
+  },
+  {
+   "drawing": "elder"
+  },
+  {
+   "id": "elder.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "Auf Unkraut- und Ruderalfluren, auf Waldlichtungen und an Wegrändern.",
+   "en": "On weedy and disturbed ground, in forest clearings and along paths.",
+   "sources": [
+    "wikipedia-de-holunder"
+   ]
+  },
+  {
+   "id": "elder.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Die Beeren reifen August bis September: erst grün, dann rot, zuletzt glänzend und fast schwarz.",
+   "en": "The berries ripen August to September: first green, then red, at last glossy and almost black.",
+   "sources": [
+    "wikipedia-de-holunder"
+   ]
+  },
+  {
+   "id": "elder.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die Blüten, in Teig ausgebacken. Die reifen Beeren nur gekocht.",
+   "en": "The flowers, baked in batter. The ripe berries only cooked.",
+   "sources": [
+    "wikipedia-de-holunder",
+    "wikipedia-en-elder",
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "elder.look1",
+   "kind": "lookalike",
+   "de": "Roter Holunder (Sambucus racemosa)",
+   "en": "Roter Holunder (Sambucus racemosa)",
+   "sources": [
+    "wikipedia-de-roter-holunder"
+   ]
+  },
+  {
+   "id": "elder.look1-hang",
+   "kind": "mark",
+   "de": "Seine Fruchtstände stehen aufrecht; beim Schwarzen Holunder hängen sie meist nach unten.",
+   "en": "Its fruit clusters stand upright; those of the elder mostly hang down.",
+   "sources": [
+    "wikipedia-de-roter-holunder"
+   ]
+  },
+  {
+   "id": "elder.look1-leaf",
+   "kind": "mark",
+   "de": "Seine Blätter sind beim Austreiben erst bronzefarben bis rot.",
+   "en": "Its leaves are bronze to red at first, when they come out.",
+   "sources": [
+    "wikipedia-de-roter-holunder"
+   ]
+  },
+  {
+   "id": "elder.look1-raw",
+   "kind": "bad",
+   "de": "Seine Früchte sind roh und unreif giftig.",
+   "en": "Its fruit is poisonous raw and unripe.",
+   "sources": [
+    "wikipedia-de-roter-holunder"
+   ]
+  },
+  {
+   "id": "elder.look1-seed",
+   "kind": "bad",
+   "de": "Gering giftig: Nach den Samen kann es Übelkeit, Brechreiz und Durchfall geben.",
+   "en": "Mildly poisonous: its seeds can cause nausea, retching and diarrhoea.",
+   "sources": [
+    "gizbonn-traubenholunder"
+   ]
+  },
+  {
+   "id": "elder.look1-cook",
+   "kind": "bad",
+   "de": "Das Gift der Samen wird durch Kochen nicht unschädlich.",
+   "en": "Cooking does not make the seeds safe.",
+   "sources": [
+    "wikipedia-de-roter-holunder"
+   ]
+  },
+  {
+   "id": "elder.look2",
+   "kind": "lookalike",
+   "de": "Zwerg-Holunder (Sambucus ebulus)",
+   "en": "Zwerg-Holunder (Sambucus ebulus)",
+   "sources": [
+    "wikipedia-de-zwerg-holunder"
+   ]
+  },
+  {
+   "id": "elder.look2-herb",
+   "kind": "mark",
+   "de": "Ein Kraut von 0,5 bis 1,5 m; die beiden anderen Holunder sind Gehölze.",
+   "en": "A herb of 0.5 to 1.5 m; the other two elders are woody.",
+   "sources": [
+    "wikipedia-de-zwerg-holunder",
+    "gizbonn-zwergholunder"
+   ]
+  },
+  {
+   "id": "elder.look2-smell",
+   "kind": "mark",
+   "de": "Er riecht widerlich.",
+   "en": "It has a foul smell.",
+   "sources": [
+    "gizbonn-zwergholunder"
+   ]
+  },
+  {
+   "id": "elder.look2-all",
+   "kind": "bad",
+   "de": "Alle Teile sind giftig, vor allem die Samen der schwarzen Beeren.",
+   "en": "All parts are poisonous, above all the seeds of the black berries.",
+   "sources": [
+    "wikipedia-de-zwerg-holunder"
+   ]
+  },
+  {
+   "id": "elder.look2-signs",
+   "kind": "bad",
+   "de": "Giftig: Nach den Früchten Erbrechen, Übelkeit und Durchfall; auch tödliche Vergiftungen sind bekannt.",
+   "en": "Poisonous: after eating the fruit, vomiting, nausea and diarrhoea; deaths are known too.",
+   "sources": [
+    "wikipedia-de-zwerg-holunder"
+   ]
+  },
+  {
+   "id": "elder.unripe",
+   "kind": "dont",
+   "de": "Keine unreifen und keine rohen Beeren essen: Sie sind giftig.",
+   "en": "Do not eat unripe or raw berries: they are poisonous.",
+   "sources": [
+    "wikipedia-en-elder",
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "elder.parts",
+   "kind": "dont",
+   "de": "Keine anderen Teile essen: Außer Blüten und reifen Beeren ist die Pflanze giftig, auch die Samen reifer Beeren.",
+   "en": "Eat no other part: apart from the flowers and ripe berries the plant is poisonous, the seeds of ripe berries too.",
+   "sources": [
+    "wikipedia-en-elder"
+   ]
+  }
+ ]
+}

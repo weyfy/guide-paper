@@ -1,0 +1,65 @@
+{
+ "id": "water",
+ "chapter": "basics",
+ "title": {
+  "de": "Trinkwasser",
+  "en": "Drinking water"
+ },
+ "items": [
+  {
+   "id": "water.boil",
+   "kind": "step",
+   "de": "Wasser sprudelnd aufkochen: Das macht Bakterien, Viren und Protozoen unschädlich.",
+   "en": "Bring water to a rolling boil: this makes bacteria, viruses and protozoa harmless.",
+   "sources": [
+    "who-boil",
+    "who-tn5"
+   ]
+  },
+  {
+   "id": "water.cool",
+   "kind": "step",
+   "de": "Einmal sprudelnd aufkochen, dann langsam abkühlen lassen, über 10 Minuten.",
+   "en": "Bring it to a rolling boil once, then let it cool slowly, over 10 minutes.",
+   "sources": [
+    "lra-abkochen"
+   ]
+  },
+  {
+   "id": "water.chemicals",
+   "kind": "note",
+   "de": "Abkochen und Filtern entfernen keine Chemikalien.",
+   "en": "Boiling and filtering do not remove chemicals.",
+   "sources": [
+    "who-tn5"
+   ]
+  },
+  {
+   "id": "water.later",
+   "kind": "note",
+   "de": "Abgekochtes Wasser ist danach nicht geschützt.",
+   "en": "Boiled water has no lasting protection afterwards.",
+   "sources": [
+    "wikipedia-water"
+   ]
+  },
+  {
+   "id": "water.filter",
+   "kind": "note",
+   "de": "Die meisten Pumpfilter halten Bakterien und Protozoen zurück, aber keine Viren.",
+   "en": "Most pump filters stop bacteria and protozoa, but not viruses.",
+   "sources": [
+    "wikipedia-water"
+   ]
+  },
+  {
+   "id": "water.tablets",
+   "kind": "note",
+   "de": "Jod- oder Chlortabletten wirken nicht sicher gegen den Erreger Cryptosporidium. Abkochen wirkt.",
+   "en": "Iodine or chlorine tablets do not reliably kill the germ Cryptosporidium. Boiling does.",
+   "sources": [
+    "army-survival"
+   ]
+  }
+ ]
+}

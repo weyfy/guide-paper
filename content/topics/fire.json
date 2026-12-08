@@ -1,0 +1,76 @@
+{
+ "id": "fire",
+ "chapter": "basics",
+ "title": {
+  "de": "Feuer",
+  "en": "Fire"
+ },
+ "items": [
+  {
+   "id": "fire.season",
+   "kind": "note",
+   "de": "Vom 1. März bis 31. Oktober gilt in jedem Bundesland im Wald: kein Feuer, nicht rauchen. Manche Länder verbieten es das ganze Jahr.",
+   "en": "Fire and smoking in forests are banned in all German states from 1 March to 31 October, in some all year.",
+   "sources": [
+    "dfv-feuer"
+   ]
+  },
+  {
+   "id": "fire.bavaria",
+   "kind": "note",
+   "de": "Bayern: Im Wald und näher als 100 m am Wald braucht ein offenes Feuer eine Erlaubnis.",
+   "en": "Bavaria: in a forest or within 100 m of one, an open fire needs a permit.",
+   "sources": [
+    "baywaldg-17"
+   ]
+  },
+  {
+   "id": "fire.bales",
+   "kind": "step",
+   "de": "Offenes Feuer: mindestens 100 m Abstand zu allem, was leicht brennt, wie Stroh oder trockenes Schilf.",
+   "en": "Open fire: keep at least 100 m from anything that burns easily, such as straw or dry reeds.",
+   "sources": [
+    "dfv-feuer"
+   ]
+  },
+  {
+   "id": "fire.wind",
+   "kind": "dont",
+   "de": "Kein Feuer bei starkem Wind oder Trockenheit.",
+   "en": "No fire in strong wind or drought.",
+   "sources": [
+    "dfv-feuer",
+    "uba-lagerfeuer"
+   ]
+  },
+  {
+   "id": "fire.ready",
+   "kind": "step",
+   "de": "Löschmittel bereithalten: Wasser, Sand und eine Schaufel.",
+   "en": "Keep water, sand and a shovel ready to put it out.",
+   "sources": [
+    "dfv-feuer"
+   ]
+  },
+  {
+   "id": "fire.watch",
+   "kind": "dont",
+   "de": "Das Feuer nie unbeaufsichtigt lassen.",
+   "en": "Never leave the fire unwatched.",
+   "sources": [
+    "dfv-feuer",
+    "baywaldg-17"
+   ]
+  },
+  {
+   "id": "fire.out",
+   "kind": "step",
+   "de": "Beim Gehen Feuer und Glut ganz löschen, die Glut mit Wasser.",
+   "en": "When you leave, put out the fire and embers completely, the embers with water.",
+   "sources": [
+    "dfv-feuer",
+    "uba-lagerfeuer"
+   ]
+  }
+ ]
+}

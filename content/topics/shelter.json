@@ -1,0 +1,64 @@
+{
+ "id": "shelter",
+ "chapter": "basics",
+ "title": {
+  "de": "Schutz und Wärme",
+  "en": "Shelter and warmth"
+ },
+ "items": [
+  {
+   "id": "shelter.why",
+   "kind": "note",
+   "de": "Der Körper verliert Wärme durch Kälte, Nässe und Wind, am meisten durch alle drei zusammen.",
+   "en": "The body loses heat through cold, wet and wind, most of all through the three together.",
+   "sources": [
+    "dav-biwak"
+   ]
+  },
+  {
+   "id": "shelter.order",
+   "kind": "step",
+   "de": "Den Platz in dieser Reihenfolge wählen: sicher, windgeschützt, trocken, eben.",
+   "en": "Choose the place in this order: safe, out of the wind, dry, level.",
+   "sources": [
+    "dav-biwak"
+   ]
+  },
+  {
+   "id": "shelter.place",
+   "kind": "step",
+   "de": "Sicher vor Steinschlag und Absturz. Nicht auf Grat oder Gipfel. Nicht auf feuchtem Boden.",
+   "en": "Safe from falling rocks and falls. Not on a ridge or summit. Not on damp ground.",
+   "sources": [
+    "dav-biwak"
+   ]
+  },
+  {
+   "id": "shelter.ground",
+   "kind": "step",
+   "de": "Gegen die Bodenkälte unterlegen: Rucksack, Seil, Zweige, trockenes Moos oder Gras.",
+   "en": "Insulate from the cold ground: rucksack, rope, branches, dry moss or grass.",
+   "sources": [
+    "dav-biwak"
+   ]
+  },
+  {
+   "id": "shelter.bag",
+   "kind": "step",
+   "de": "Gegen Wind und Nässe hilft ein Biwaksack am besten.",
+   "en": "Against wind and wet, a bivvy bag works best.",
+   "sources": [
+    "dav-biwak"
+   ]
+  },
+  {
+   "id": "shelter.clothes",
+   "kind": "step",
+   "de": "Alles anziehen, bevor man friert.",
+   "en": "Put everything on before you get cold.",
+   "sources": [
+    "dav-biwak"
+   ]
+  }
+ ]
+}

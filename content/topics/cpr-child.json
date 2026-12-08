@@ -1,0 +1,149 @@
+{
+ "id": "cpr-child",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Wiederbelebung: Kinder",
+  "en": "CPR: children"
+ },
+ "items": [
+  {
+   "id": "cpr-child.call",
+   "kind": "step",
+   "de": "Reagiert das Kind nicht: sofort 112 rufen, Handy auf Lautsprecher. Ohne Handy: erst 1 Minute wiederbeleben, dann Hilfe holen.",
+   "en": "If the child does not respond: call 112 at once, mobile on speaker. No phone: give CPR for 1 minute first, then go for help.",
+   "sources": [
+    "rcuk-pbls",
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "cpr-child.airway",
+   "kind": "step",
+   "de": "Die Atemwege öffnen: Kopf nach hinten neigen, Kinn anheben. Beim Säugling den Kopf nur leicht neigen, so dass er gerade bleibt.",
+   "en": "Open the airway: tilt the head back, lift the chin. For a baby, tilt the head only slightly, so that it stays straight.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.airway-age",
+   "kind": "note",
+   "de": "Säugling: das Kinn mit zwei Fingern am Knochen anheben, nicht ins Weiche drücken. Größeres Kind: stärker neigen. Jugendliche: ganz nach hinten, wie bei Erwachsenen.",
+   "en": "Baby: lift the chin with two fingers on the bone, not pressing the soft parts. Older child: tilt more. Teenager: tilt fully back, as for adults.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.check",
+   "kind": "step",
+   "de": "Höchstens 10 Sekunden prüfen: Atmet das Kind normal, gibt es Lebenszeichen? Atmet es normal: Atemwege offen halten; stabile Seitenlage nur, wenn es keinen Unfall und keine Verletzung gab; Atmung laufend prüfen. Sonst oder im Zweifel: weiter mit der Wiederbelebung.",
+   "en": "Check for up to 10 seconds: is the child breathing normally, any signs of life? Breathing normally: keep the airway open; recovery position only if there was no accident and no injury; keep checking the breathing. If not, or in doubt: go on with CPR.",
+   "sources": [
+    "rcuk-pbls",
+    "rcuk-fa",
+    "drk-kinder"
+   ]
+  },
+  {
+   "id": "cpr-child.breaths",
+   "kind": "step",
+   "de": "Zuerst 5 Mal beatmen.",
+   "en": "First give 5 rescue breaths.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.blow",
+   "kind": "note",
+   "de": "Beatmen: beim Kind in den Mund blasen, beim Säugling in Mund und Nase. Etwa 1 Sekunde, bis sich die Brust sichtbar hebt.",
+   "en": "Rescue breath: for a child, blow into the mouth; for a baby, into mouth and nose. About 1 second, until the chest visibly rises.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.hand",
+   "kind": "step",
+   "de": "Auf die untere Hälfte des Brustbeins drücken, in jedem Alter.",
+   "en": "Press on the lower half of the breastbone, at every age.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.baby",
+   "kind": "step",
+   "de": "Säugling: mit beiden Daumen drücken, die Hände umfassen den Brustkorb.",
+   "en": "Baby: press with both thumbs, hands round the chest.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.baby-drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: beim Säugling mit zwei Fingerkuppen einer Hand drücken.",
+   "en": "German Red Cross: for a baby, press with two fingertips of one hand.",
+   "sources": [
+    "drk-kinder"
+   ]
+  },
+  {
+   "id": "cpr-child.depth",
+   "kind": "step",
+   "de": "Die Brust um mindestens ein Drittel ihrer Tiefe eindrücken, nie tiefer als 6 cm.",
+   "en": "Press the chest down by at least one third of its depth, never deeper than 6 cm.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.teen",
+   "kind": "note",
+   "de": "Jugendliche: 5 bis 6 cm, wie bei Erwachsenen.",
+   "en": "Teenagers: 5 to 6 cm, as for adults.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.rate",
+   "kind": "step",
+   "de": "100 bis 120 Mal pro Minute drücken.",
+   "en": "Press 100 to 120 times a minute.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.ratio",
+   "kind": "step",
+   "de": "In Kinder-Wiederbelebung geschult: 15 Mal drücken, 2 Mal beatmen. Sonst 30 zu 2.",
+   "en": "Trained in child CPR: 15 pushes, 2 breaths. Otherwise 30 to 2.",
+   "sources": [
+    "rcuk-pbls"
+   ]
+  },
+  {
+   "id": "cpr-child.drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: vor dem ersten Drücken bis zu 5 Atemspenden und die Atmung erneut prüfen; atmet das Kind nicht normal oder im Zweifel: 30 zu 2. Die Brust ein Drittel bis zur Hälfte eindrücken: Säugling etwa 4 cm, Kind etwa 5 cm.",
+   "en": "German Red Cross: before the first push, up to 5 breaths and a second breathing check; if the child is not breathing normally, or in doubt: 30 to 2. Press the chest down one third to one half: baby about 4 cm, child about 5 cm.",
+   "sources": [
+    "drk-kinder"
+   ]
+  },
+  {
+   "id": "cpr-child.drk-alone",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: allein und noch kein Notruf? Nach einer Minute Wiederbelebung 112 wählen.",
+   "en": "German Red Cross: alone and no call made yet? Call 112 after one minute of CPR.",
+   "sources": [
+    "drk-kinder"
+   ]
+  }
+ ]
+}

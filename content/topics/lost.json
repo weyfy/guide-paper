@@ -1,0 +1,79 @@
+{
+ "id": "lost",
+ "chapter": "basics",
+ "title": {
+  "de": "Verlaufen",
+  "en": "Lost"
+ },
+ "items": [
+  {
+   "id": "lost.back",
+   "kind": "step",
+   "de": "Meist am besten: den Weg zurückgehen, bis zum letzten Punkt, an dem man sich noch auskannte.",
+   "en": "Usually best: go back the way you came, to the last point where you knew the way.",
+   "sources": [
+    "dav-falsch"
+   ]
+  },
+  {
+   "id": "lost.signal",
+   "kind": "step",
+   "de": "Kein Empfang: den Ort wechseln.",
+   "en": "No phone signal: move to another place.",
+   "sources": [
+    "oesterreich-berg"
+   ]
+  },
+  {
+   "id": "lost.early",
+   "kind": "step",
+   "de": "Die Rettung lieber zu früh als zu spät rufen, vor allem wenn es dunkel wird.",
+   "en": "Call rescue too early rather than too late, above all when dark is coming.",
+   "sources": [
+    "dav-kind"
+   ]
+  },
+  {
+   "id": "lost.two",
+   "kind": "note",
+   "de": "Hilfe zu Fuß holen: am besten zu zweit.",
+   "en": "Fetching help on foot: best in twos.",
+   "sources": [
+    "dav-notfall-alpin"
+   ]
+  },
+  {
+   "id": "lost.injured",
+   "kind": "dont",
+   "de": "Eine verletzte Person nur allein lassen, wenn es keinen anderen Weg gibt.",
+   "en": "Leave an injured person alone only if there is no other way.",
+   "sources": [
+    "dav-notfall-alpin"
+   ]
+  },
+  {
+   "head": {
+    "de": "Kinder",
+    "en": "Children"
+   }
+  },
+  {
+   "id": "lost.child",
+   "kind": "step",
+   "de": "Den Weg nicht verlassen. Zum Weg zurückgehen. Geht beides nicht: am Ort bleiben.",
+   "en": "Do not leave the path. Go back to the path. If neither works: stay where you are.",
+   "sources": [
+    "dav-kind"
+   ]
+  },
+  {
+   "id": "lost.whistle",
+   "kind": "note",
+   "de": "Eine Trillerpfeife hilft Kindern, sich bemerkbar zu machen.",
+   "en": "A whistle helps children make themselves noticed.",
+   "sources": [
+    "dav-kind"
+   ]
+  }
+ ]
+}

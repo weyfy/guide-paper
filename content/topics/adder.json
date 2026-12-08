@@ -1,0 +1,149 @@
+{
+ "id": "adder",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Kreuzotter",
+  "en": "Adder bite"
+ },
+ "items": [
+  {
+   "id": "adder.call",
+   "kind": "step",
+   "de": "Sofort 112 rufen.",
+   "en": "Call 112 at once.",
+   "sources": [
+    "rcuk-fa",
+    "nhs-snake",
+    "drk-notruf"
+   ]
+  },
+  {
+   "id": "adder.calm",
+   "kind": "step",
+   "de": "Die Person beruhigen und ruhen lassen.",
+   "en": "Keep the person calm and at rest.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "adder.lie",
+   "kind": "step",
+   "de": "Die Person flach hinlegen und liegen lassen, bis der Rettungsdienst kommt. Wenn möglich in die Seitenlage; der Biss spricht nicht dagegen.",
+   "en": "Lay the person flat and keep them lying down until the ambulance comes. If possible, in the recovery position; the bite is no reason against it.",
+   "sources": [
+    "gizbonn-kreuzotter",
+    "nhs-snake"
+   ]
+  },
+  {
+   "id": "adder.still",
+   "kind": "step",
+   "de": "Den gebissenen Arm oder das Bein ruhig stellen, zum Beispiel mit einer Schiene.",
+   "en": "Keep the bitten arm or leg still, for example with a splint.",
+   "sources": [
+    "rcuk-fa",
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.rings",
+   "kind": "step",
+   "de": "Enge Kleidung, Ringe und Uhren an diesem Arm oder Bein abnehmen.",
+   "en": "Take off tight clothes, rings and watches from that arm or leg.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "adder.no-bandage",
+   "kind": "dont",
+   "de": "Kein Druckverband, kein Eis, keine Wärme, nicht abbinden.",
+   "en": "No pressure dressing, no ice, no heat, no tourniquet.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "adder.no-cut",
+   "kind": "dont",
+   "de": "Nicht in die Wunde schneiden. Nicht aussaugen.",
+   "en": "Do not cut the wound. Do not suck it.",
+   "sources": [
+    "rcuk-fa",
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.no-pills",
+   "kind": "dont",
+   "de": "Kein Aspirin, kein Ibuprofen.",
+   "en": "No aspirin, no ibuprofen.",
+   "sources": [
+    "nhs-snake"
+   ]
+  },
+  {
+   "head": {
+    "de": "Die Kreuzotter",
+    "en": "The adder"
+   }
+  },
+  {
+   "id": "adder.look",
+   "kind": "note",
+   "de": "Die Kreuzotter ist grau oder rotbraun, mit einem dunklen Zickzackband auf dem Rücken.",
+   "en": "The adder is grey or reddish-brown and has a dark zig-zag line along its back.",
+   "sources": [
+    "nhs-snake",
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.black",
+   "kind": "note",
+   "de": "Es gibt auch ganz schwarze Kreuzottern.",
+   "en": "Some adders are all black.",
+   "sources": [
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.eye",
+   "kind": "note",
+   "de": "Senkrechte, schlitzförmige Pupille. Selten länger als 60 bis 70 cm.",
+   "en": "Vertical slit pupil. Rarely longer than 60 to 70 cm.",
+   "sources": [
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.mix",
+   "kind": "note",
+   "de": "Die ungiftige Schlingnatter wird leicht mit ihr verwechselt.",
+   "en": "The harmless smooth snake is easily mistaken for it.",
+   "sources": [
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.signs",
+   "kind": "note",
+   "de": "Zeichen: starke Schwellung, blaurote Haut und Schmerzen um den Biss. Die Schmerzen können auch fehlen.",
+   "en": "Signs: strong swelling, blue-red skin and pain round the bite. The pain can also be missing.",
+   "sources": [
+    "gizbonn-kreuzotter"
+   ]
+  },
+  {
+   "id": "adder.rare",
+   "kind": "note",
+   "de": "Lebensgefährliche Bisse sind sehr selten. Am meisten gefährdet sind ältere Menschen und kleine Kinder.",
+   "en": "Life-threatening bites are very rare. Old people and small children are most at risk.",
+   "sources": [
+    "gizbonn-kreuzotter"
+   ]
+  }
+ ]
+}

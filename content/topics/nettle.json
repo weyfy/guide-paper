@@ -1,0 +1,100 @@
+{
+ "id": "nettle",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Große Brennnessel",
+  "en": "Common nettle"
+ },
+ "items": [
+  {
+   "id": "nettle.names",
+   "kind": "names",
+   "de": "Englisch: common nettle. Lateinisch: Urtica dioica.",
+   "en": "German: Große Brennnessel. Latin: Urtica dioica.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "drawing": "nettle"
+  },
+  {
+   "id": "nettle.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "Zeigt stickstoffreichen Boden an; besonders häufig an Waldrändern.",
+   "en": "A sign of nitrogen-rich ground; especially common at the edges of woods.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "id": "nettle.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Blüht Juli bis Oktober; Früchte reif September bis Oktober.",
+   "en": "Flowers July to October; fruit ripe September to October.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "id": "nettle.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die Blätter, gekocht als Spinat oder als Salat. Getrocknet, gewässert, gekocht oder mechanisch bearbeitet brennen sie nicht mehr.",
+   "en": "The leaves, cooked as spinach or as a salad. Dried, soaked, cooked or mechanically worked, they no longer sting.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "id": "nettle.look",
+   "kind": "lookalike",
+   "de": "Weiße Taubnessel (Lamium album)",
+   "en": "white dead-nettle (Lamium album)",
+   "sources": [
+    "wikipedia-en-lamium"
+   ]
+  },
+  {
+   "id": "nettle.look-mark",
+   "kind": "mark",
+   "de": "Sieht ähnlich aus, brennt aber nicht.",
+   "en": "Looks alike, but does not sting.",
+   "sources": [
+    "wikipedia-en-lamium"
+   ]
+  },
+  {
+   "id": "nettle.look-bad",
+   "kind": "bad",
+   "de": "Harmlos: Ihre jungen Blätter isst man auch, roh oder gekocht.",
+   "en": "Harmless: its young leaves are eaten too, raw or cooked.",
+   "sources": [
+    "wikipedia-de-taubnessel"
+   ]
+  },
+  {
+   "id": "nettle.late",
+   "kind": "note",
+   "de": "Nach der Blüte, wenn sich Samen bilden, können die Blätter Nieren und Harnwege reizen: junge Triebe nehmen.",
+   "en": "After flowering, once seeds form, the leaves can irritate the kidneys and urinary tract: take the young shoots.",
+   "sources": [
+    "wikipedia-de-brennnessel"
+   ]
+  },
+  {
+   "id": "nettle.wash",
+   "kind": "note",
+   "de": "Wie alle Wildkräuter vor dem Essen gründlich waschen (Fuchsbandwurm).",
+   "en": "Like all wild herbs, wash well before eating (fox tapeworm).",
+   "sources": [
+    "lgl-fuchsbandwurm"
+   ]
+  }
+ ]
+}

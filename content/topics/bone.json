@@ -1,0 +1,137 @@
+{
+ "id": "bone",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Knochenbruch und Verstauchung",
+  "en": "Broken bone and sprain"
+ },
+ "items": [
+  {
+   "head": {
+    "de": "Knochenbruch",
+    "en": "Broken bone"
+   }
+  },
+  {
+   "id": "bone.still",
+   "kind": "step",
+   "de": "Ruhig stellen. Die Bruchstelle nicht bewegen.",
+   "en": "Keep it still. Do not move the break.",
+   "sources": [
+    "drk-knochen"
+   ]
+  },
+  {
+   "id": "bone.call",
+   "kind": "step",
+   "de": "Bei einem Bruch: 112 rufen.",
+   "en": "For a broken bone: call 112.",
+   "sources": [
+    "drk-knochen",
+    "drk-notruf",
+    "nhs-sprains"
+   ]
+  },
+  {
+   "id": "bone.straighten",
+   "kind": "dont",
+   "de": "Nicht einrenken und nicht gerade ziehen.",
+   "en": "Do not try to set it or straighten it.",
+   "sources": [
+    "drk-knochen"
+   ]
+  },
+  {
+   "id": "bone.open",
+   "kind": "step",
+   "de": "Offener Bruch: mit einer Wundauflage bedecken.",
+   "en": "Open break: cover it with a wound dressing.",
+   "sources": [
+    "drk-knochen"
+   ]
+  },
+  {
+   "id": "bone.closed",
+   "kind": "step",
+   "de": "Geschlossener Bruch: mit nassen Tüchern oder Wasser kühlen.",
+   "en": "Closed break: cool it with wet cloths or water.",
+   "sources": [
+    "drk-knochen"
+   ]
+  },
+  {
+   "id": "bone.shock",
+   "kind": "step",
+   "de": "Auf Schock achten und ihn behandeln (Thema Schock).",
+   "en": "Watch for shock and treat it (topic Shock).",
+   "sources": [
+    "drk-knochen"
+   ]
+  },
+  {
+   "head": {
+    "de": "Verstauchung",
+    "en": "Sprain"
+   },
+   "call": true
+  },
+  {
+   "id": "bone.rest",
+   "kind": "step",
+   "de": "Ruhe, Kühlen, Druck, Hochlagern.",
+   "en": "Rest, ice, compression, raise.",
+   "sources": [
+    "drk-gelenk",
+    "nhs-sprains"
+   ]
+  },
+  {
+   "id": "bone.cloth",
+   "kind": "step",
+   "de": "Das Kühlpack in ein Tuch wickeln.",
+   "en": "Wrap the ice pack in a cloth.",
+   "sources": [
+    "drk-gelenk",
+    "nhs-sprains"
+   ]
+  },
+  {
+   "id": "bone.doctor",
+   "kind": "step",
+   "de": "Dann zum Arzt oder 112 rufen.",
+   "en": "Then see a doctor, or call 112.",
+   "sources": [
+    "drk-gelenk"
+   ]
+  },
+  {
+   "id": "bone.differ",
+   "kind": "note",
+   "de": "Wie lange kühlen? Zwei Fachstellen sagen Verschiedenes:",
+   "en": "How long to cool? Two authorities differ:",
+   "sources": [
+    "drk-gelenk",
+    "nhs-sprains"
+   ]
+  },
+  {
+   "id": "bone.drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: ohne Pause 30 bis 45 Minuten kühlen.",
+   "en": "German Red Cross: cool without a break for 30 to 45 minutes.",
+   "sources": [
+    "drk-gelenk"
+   ]
+  },
+  {
+   "id": "bone.nhs",
+   "kind": "other",
+   "de": "NHS (Großbritannien): ein Kühlpack bis zu 20 Minuten, alle 2 bis 3 Stunden.",
+   "en": "NHS (UK): an ice pack for 20 minutes at most; repeat every 2 to 3 hours.",
+   "sources": [
+    "nhs-sprains"
+   ]
+  }
+ ]
+}

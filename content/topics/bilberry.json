@@ -1,0 +1,140 @@
+{
+ "id": "bilberry",
+ "chapter": "plants",
+ "plant": {
+  "eat": true
+ },
+ "title": {
+  "de": "Heidelbeere",
+  "en": "Bilberry"
+ },
+ "items": [
+  {
+   "id": "bilberry.names",
+   "kind": "names",
+   "de": "Englisch: bilberry. Lateinisch: Vaccinium myrtillus.",
+   "en": "German: Heidelbeere. Latin: Vaccinium myrtillus.",
+   "sources": [
+    "wikipedia-de-heidelbeere",
+    "wikipedia-en-bilberry"
+   ]
+  },
+  {
+   "drawing": "bilberry"
+  },
+  {
+   "id": "bilberry.where",
+   "kind": "fact",
+   "label": "where",
+   "de": "Auf sauren Böden: Heiden, Moore, lichte Wälder; bis 2350 m hoch.",
+   "en": "On acid soils: heaths, moors, open woods; up to 2350 m high.",
+   "sources": [
+    "wikipedia-en-bilberry"
+   ]
+  },
+  {
+   "id": "bilberry.when",
+   "kind": "fact",
+   "label": "when",
+   "de": "Früchte von Juli bis September.",
+   "en": "Fruit from July to September.",
+   "sources": [
+    "wikipedia-de-heidelbeere"
+   ]
+  },
+  {
+   "id": "bilberry.marks",
+   "kind": "fact",
+   "label": "marks",
+   "de": "Beeren schwarzblau, höchstens 1 cm, rund und etwas flach, jede für sich.",
+   "en": "Berries black-blue, at most 1 cm, round and a little flat, each on its own.",
+   "sources": [
+    "wikipedia-de-heidelbeere"
+   ]
+  },
+  {
+   "id": "bilberry.eat",
+   "kind": "fact",
+   "label": "eat",
+   "de": "Die Beeren. Vorher gründlich waschen; Erhitzen über 60 °C ist das Sicherste.",
+   "en": "The berries. Wash them well first; heating above 60 °C is safest.",
+   "sources": [
+    "lgl-fuchsbandwurm",
+    "wikipedia-de-heidelbeere",
+    "wikipedia-en-bilberry"
+   ]
+  },
+  {
+   "id": "bilberry.look1",
+   "kind": "lookalike",
+   "de": "Tollkirsche (giftig)",
+   "en": "deadly nightshade (poisonous)",
+   "sources": [
+    "bfr-giftpflanzen"
+   ]
+  },
+  {
+   "id": "bilberry.look1-mark",
+   "kind": "mark",
+   "de": "Fünf Kelchlappen liegen wie ein Stern um ihre schwarze Beere von 10 bis 15 mm.",
+   "en": "Five calyx lobes sit like a star around its black berry of 10 to 15 mm.",
+   "sources": [
+    "toxinfo-beeren"
+   ]
+  },
+  {
+   "id": "bilberry.look1-bad",
+   "kind": "bad",
+   "de": "Schon eine Beere macht einem Kleinkind deutliche Beschwerden; schwere können schnell einsetzen.",
+   "en": "One berry is enough for clear symptoms in a small child; severe ones can start quickly.",
+   "sources": [
+    "toxinfo-beeren"
+   ]
+  },
+  {
+   "id": "bilberry.look2",
+   "kind": "lookalike",
+   "de": "Rauschbeere (Vaccinium uliginosum)",
+   "en": "Rauschbeere (Vaccinium uliginosum)",
+   "sources": [
+    "wikipedia-de-rauschbeere"
+   ]
+  },
+  {
+   "id": "bilberry.look2-twig",
+   "kind": "mark",
+   "de": "Ihre jungen Zweige sind rund, bei der Heidelbeere grün und kantig.",
+   "en": "Its young twigs are round; the bilberry’s are green and angular.",
+   "sources": [
+    "wikipedia-de-rauschbeere"
+   ]
+  },
+  {
+   "id": "bilberry.look2-flesh",
+   "kind": "mark",
+   "de": "Innen sind Fruchtfleisch und Saft hell, bei der Heidelbeere violett.",
+   "en": "Inside, its flesh and juice are pale; the bilberry’s are violet.",
+   "sources": [
+    "wikipedia-de-rauschbeere"
+   ]
+  },
+  {
+   "id": "bilberry.look2-bad",
+   "kind": "bad",
+   "de": "Giftverdächtig: Nach dem Essen wurden gelegentlich Erbrechen, weite Pupillen und Schwindel beobachtet; vom Verzehr wird abgeraten.",
+   "en": "Suspected poisonous: after eating them, vomiting, wide pupils and dizziness were sometimes seen; eating them is advised against.",
+   "sources": [
+    "wikipedia-de-rauschbeere"
+   ]
+  },
+  {
+   "id": "bilberry.unwashed",
+   "kind": "dont",
+   "de": "Selbst gepflückte Heidelbeeren nicht ungewaschen essen: Eier des Fuchsbandwurms können daran haften.",
+   "en": "Do not eat bilberries you picked yourself unwashed: fox tapeworm eggs can cling to them.",
+   "sources": [
+    "wikipedia-de-heidelbeere"
+   ]
+  }
+ ]
+}

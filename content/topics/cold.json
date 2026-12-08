@@ -1,0 +1,157 @@
+{
+ "id": "cold",
+ "chapter": "firstaid",
+ "call": true,
+ "title": {
+  "de": "Unterkühlung und Erfrierung",
+  "en": "Hypothermia and frostbite"
+ },
+ "items": [
+  {
+   "id": "cold.def",
+   "kind": "note",
+   "de": "Unterkühlung heißt: Körpertemperatur unter 35 °C.",
+   "en": "Hypothermia means a body temperature below 35 °C.",
+   "sources": [
+    "nhs-hypothermia"
+   ]
+  },
+  {
+   "id": "cold.call",
+   "kind": "step",
+   "de": "112 rufen.",
+   "en": "Call 112.",
+   "sources": [
+    "drk-kaelte",
+    "nhs-hypothermia"
+   ]
+  },
+  {
+   "id": "cold.cover",
+   "kind": "step",
+   "de": "Mit trockenen Decken oder Kleidern zudecken.",
+   "en": "Cover the person with dry blankets or clothes.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "cold.wet",
+   "kind": "step",
+   "de": "Nasse Kleidung vorsichtig ausziehen und gegen trockene tauschen.",
+   "en": "Gently take off wet clothes and put on dry ones.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "cold.ground",
+   "kind": "step",
+   "de": "Gegen den kalten Boden isolieren, zum Beispiel mit Decken oder Matten.",
+   "en": "Insulate the person from the cold ground, for example with blankets or mats.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "cold.wind",
+   "kind": "step",
+   "de": "Vor Wind schützen: abschirmen oder an einen geschützten Ort bringen.",
+   "en": "Protect the person from wind: shield them or move them to a sheltered place.",
+   "sources": [
+    "rcuk-fa"
+   ]
+  },
+  {
+   "id": "cold.drink",
+   "kind": "step",
+   "de": "Ist die Person wach: warme, gezuckerte Getränke.",
+   "en": "If the person is awake: warm, sweet drinks.",
+   "sources": [
+    "drk-kaelte"
+   ]
+  },
+  {
+   "id": "cold.alcohol",
+   "kind": "dont",
+   "de": "Kein Alkohol.",
+   "en": "No alcohol.",
+   "sources": [
+    "drk-kaelte"
+   ]
+  },
+  {
+   "id": "cold.rub",
+   "kind": "dont",
+   "de": "Keine aktive Wärme: nicht reiben, keine Wärmflasche.",
+   "en": "No active warming: do not rub, no hot-water bottle.",
+   "sources": [
+    "drk-kaelte"
+   ]
+  },
+  {
+   "id": "cold.stage2",
+   "kind": "step",
+   "de": "Wird die Person immer müder oder bewusstlos: nicht mehr aufwärmen, nur zudecken. Bewusstlos und atmet: stabile Seitenlage, nicht nach einem Unfall. Atmet sie nicht normal: wiederbeleben.",
+   "en": "If the person gets ever more drowsy or unconscious: stop warming, only cover them. Unconscious and breathing: recovery position, not after an accident. Not breathing normally: CPR.",
+   "sources": [
+    "drk-kaelte",
+    "rcuk-fa"
+   ]
+  },
+  {
+   "head": {
+    "de": "Erfrierung",
+    "en": "Frostbite"
+   },
+   "call": true
+  },
+  {
+   "id": "cold.frost-call",
+   "kind": "step",
+   "de": "112 rufen.",
+   "en": "Call 112.",
+   "sources": [
+    "drk-kaelte",
+    "nhs-frostbite"
+   ]
+  },
+  {
+   "id": "cold.first",
+   "kind": "note",
+   "de": "Unterkühlung und Erfrierung zugleich: zuerst die Unterkühlung behandeln.",
+   "en": "Hypothermia and frostbite together: treat the hypothermia first.",
+   "sources": [
+    "drk-kaelte"
+   ]
+  },
+  {
+   "id": "cold.erc",
+   "kind": "note",
+   "de": "Erfrierungen: zwei Fachstellen sagen Verschiedenes.",
+   "en": "Frostbite: two authorities differ.",
+   "sources": [
+    "drk-kaelte",
+    "nhs-frostbite"
+   ]
+  },
+  {
+   "id": "cold.frost-drk",
+   "kind": "other",
+   "de": "Deutsches Rotes Kreuz: mit der eigenen Körperwärme wärmen (nicht bei hart gefrorenen Stellen). Nicht reiben, keine Wärmflasche.",
+   "en": "German Red Cross: warm with your own body heat (not if the part is frozen hard). Do not rub, no hot-water bottle.",
+   "sources": [
+    "drk-kaelte"
+   ]
+  },
+  {
+   "id": "cold.frost-nhs",
+   "kind": "other",
+   "de": "NHS (Großbritannien): den Körperteil in warmes, nicht heißes Wasser legen. Kein Feuer, keine Heizung.",
+   "en": "NHS (UK): put the body part in warm, not hot, water. No fire, no radiator.",
+   "sources": [
+    "nhs-frostbite"
+   ]
+  }
+ ]
+}
