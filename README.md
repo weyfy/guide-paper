@@ -6,6 +6,13 @@ It is QML only: no helper, no network, no timer.
 
 The guide does not replace a first aid course. In an emergency, call 112 first.
 
+**Made by AI.** Claude, the AI model of Anthropic, made this guide as a coding agent in
+[Claude Code](https://claude.com/claude-code): it read the sources, wrote every statement in German and English,
+drew the knots and wrote the pages, the tests and this page. Other runs of Claude that had not written the text
+checked each statement against its source. No doctor, first aid trainer or botanist has checked the text. The
+sources and the plant drawings are other people's work; `content/CREDITS.md` and `THIRD-PARTY.md` name them. A
+person set the goal and chose the topics.
+
 ![First page, upright](docs/screenshots/en-up-1-home.png)
 
 ## Pages
